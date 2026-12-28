@@ -1168,3 +1168,123 @@ Exploring also means holding still for long enough.
 - *Let her decide when she wants.* On the form she wrote: “Pending”. It was approved.
 
 Origin is a fact. Belonging gets made little by little.
+
+**Playing time.** On Lumeco c a kicked ball takes half a minute to come down. There’s a match today, and today was also the day to calibrate the antenna.
+- *Play the match.* It ended 0–0, because nobody could find the ball. They’re still looking. The antenna got calibrated late, by people with aching legs.
+- *Calibrate the antenna.* The antenna came out just right. Through it they heard, loud and clear, Obed commentating on a match nobody played.
+
+Work keeps life going. Play reminds you what for.
+
+**In the shade.** It’s −120 degrees outside. One big rock casts the only shade on Lumeco c. It fits the seed tanks or the people mending the panel.
+- *Shade for the seeds.* They worked in ten-minute shifts. Marisol claims to know what toast feels like now.
+- *Shade for the people.* They lost one tank of three. Obed labelled the empty one with everything it had held, seed by seed.
+
+There’s never shade enough for everything. Better to say aloud who it’s for.
+
+**Naming it.** Lumeco c is a catalogue name. 90 people want to change it. Maps, engines and rescues all use the old one.
+- *Let the people name it.* “Here” won. Directions are now very confusing, and nobody wants another vote.
+- *Keep the catalogue name.* Nobody got lost. In letters home, though, everyone calls it something else.
+
+A name helps you find a place. Sometimes it also helps you stay.
+
+**Erratum.** Marisol finds a mistake in the map of Lumeco. It’s Marisol’s own. Nobody else has noticed, and tomorrow there’s an award for that very map.
+- *Announce it today.* The ceremony went ahead. The award reads “for the map and the correction”. The second part is in bigger letters.
+- *Fix it quietly and tell later.* The map was right by morning. The secret lasted a month, and weighed more than the mistake.
+
+Getting it wrong is part of the method. So is saying so.
+
+**A closed door.** Obed asks to live a hundred kilometres from everyone, on Lumeco c. Not out of sadness. Just to hear what happens when nobody talks.
+- *Respect it and bring supplies.* Every month there’s a list of sounds left outside. The last one had something new: “you, arriving”.
+- *Ask Obed to stay close.* Obed stayed, on one condition: an hour of silence a day, for everyone. Now nobody wants to give it up.
+
+Wanting to be alone isn’t leaving. Still, keep the radio on.
+
+**The print.** A rock on Lumeco c holds a spiral nobody carved. The next quake will split it. Moving it might, too.
+- *Move it carefully.* It arrived in two pieces. In the break was another spiral, smaller. They still argue over which is whose child.
+- *Leave it and copy every line.* The copy took nine hours. The quake came in the tenth. Now the drawing is all there is, so nobody folds it.
+
+To keep something is to choose how you’ll lose it.
+
+**The short cut.** Passing between Lumeco and its first planet saves two months. Tilde gives it a 97% chance and refuses to round up.
+- *Take the short cut.* It worked. Nobody spoke for eleven minutes. Obed says those eleven minutes lasted the whole two months.
+- *Go the long way round.* In those two months Marisol learned to play the tiple, and Obed learned to ask for quiet.
+
+97% feels safe until you look at who’s on board.
+
+**Return ticket.** Marisol wants to go back to Earth. Nobody else understands the reactor on Lumeco c. The ship leaves in 90 hours.
+- *A hug, and off you go.* Marisol left a forty-page manual and a radio number. They’ve called twice. Once was to say hello.
+- *Ask for one more month.* Marisol stayed the month and taught three people. At the farewell, all three switched the reactor off and on by way of applause.
+
+Nobody should be indispensable. It’s unfair on the place, and worse on the person.
+
+**The white wall.** The only smooth wall on Lumeco c is the telescope’s screen. This morning it had a mural on it. It’s good.
+- *Keep the mural.* The telescope projects onto a bedsheet. Reports have mentioned “the galaxy with a hem” ever since.
+- *Paint it white.* Obed painted it white, and signed underneath. In a certain light you can see it all. Nobody has reported it.
+
+A useful wall and a loved wall can be the same one. You just need a bedsheet.
+
+**What time is it?.** A day on Lumeco c lasts 31 hours. Half the crew want to live by this sun. The other half, by the island’s clock.
+- *Live by the local sun.* Birthdays turned into algebra. Marisol had two and asked for two cakes.
+- *Keep island time.* Half the time they have breakfast in the dark. In return, when they call home, home is awake.
+
+Time is an agreement. The clock isn’t the hard part. It’s who you agree with.
+
+**The caretaker.** On Lumeco c, an old drone has spent centuries watering a garden that’s gone. It waters sand, very carefully.
+- *Plant something for it.* Three shoots came up. The drone flew a loop that wasn’t in its program. Tilde calls it an error, without much conviction.
+- *Switch it off and study it.* Its memory held the name of every flower. Marisol is drawing them from the descriptions.
+
+Looking after something that’s gone seems useless. Until someone turns up with seeds.
+
+**What’s owed.** The ship next door wants to borrow the spare filter. Last time they never gave it back. This time there are 90 people on board.
+- *Lend it again.* It came back clean, along with the first one and a crate of mangoes. The mangoes came with a long apology.
+- *Lend it, and send Obed to mind it.* Obed came back two weeks later with the filter, three recipes and a nickname best left unexplained.
+
+Trusting twice isn’t forgetting. It’s keeping count and lending anyway.
+
+**Open in a hundred years.** They’re burying a box on Lumeco c. There’s room for one more thing: the full mission log, or a recording of last night’s dinner.
+- *The log.* Whoever opens it will know the exact pressure of every tank. Marisol hid a napkin between the pages.
+- *The dinner.* You can hear plates, an argument about the hot sauce, and Obed laughing. The laugh is the most precise data in there.
+
+We ask the past what happened. We’re grateful to learn how it sounded.
+
+**The harbour.** The best spot for a harbour on Lumeco c is a bay where something glows at night. A harbour would bring medicine in days, not months.
+- *Find another bay.* The other one is further, with worse wind. The first ship arrived late and came in with its lights off, out of courtesy.
+- *Build it and go dark at night.* The harbour works by day. At night the ships wait outside, and the bay lights them.
+
+Arriving somewhere alive is like entering a house: there are hours, and there are shoes.
+
+**The hum.** There’s been a hum in the hull since they reached Lumeco. It does no harm. Marisol can’t sleep. Obed has never slept better.
+- *Find it and fix it.* It was a loose screw the size of a lentil. Obed carries it in a pocket and rattles it at bedtime.
+- *Leave it and swap cabins.* Marisol moved to the far end. A month later Marisol admitted to missing it.
+
+One noise can be a nuisance and good company. Ask before you tighten the screw.
+
+**Four minutes.** The eclipse on Lumeco c lasts four minutes and won’t happen again for 90 years. Someone has to stay inside and watch the air.
+- *Draw lots for who stays.* It was Obed. The others described it all by radio, shouting, all at once. None of it made sense. Obed says it was the best seat.
+- *Let Tilde watch alone.* Tilde kept watch. Afterwards, for the first time, it asked someone to tell it what the thing was like.
+
+Some things are only seen whole by several people, including the one who couldn’t look.
+
+**The last hot sauce.** There’s one jar left of the island’s hot sauce. Marisol wants to open it today, just because. Obed wants to analyse it so they can make more.
+- *Open it today.* It lasted eleven minutes. There were tears, not all from the chilli. Someone kept the jar to smell.
+- *Analyse it first.* The copy was identical in the lab and different at the table. It’s missing the terrace, they say.
+
+Some flavours are a formula and an afternoon. The formula is the easy half.
+
+**Whoever comes next.** Another ship will follow the route from Umbral to Lumeco. You can leave them a map with everything marked, or just the dangers.
+- *Mark everything.* They arrived without a fright. Their log says: “Lovely. Just like the map.” Tilde couldn’t tell if that was praise.
+- *Just the dangers.* They took twice as long and found an ice arch you’d missed. They named it after Marisol.
+
+Helping means clearing stones off the path. It doesn’t mean walking it for them.
+
+**The kites.** The wind on Lumeco c drives the turbines. It also carries light things, like kites, that tangle in the blades.
+- *Stop the turbines when they pass.* They pass twice a day. For those two hours everyone goes out to watch, with no power and no hurry.
+- *Move the turbines out of the way.* The new site gives less power. One kite went all the way there, looked at the turbines, and turned back.
+
+The wind already had users. You can arrive second and still have manners.
+
+**Nothing here.** The study of Lumeco c is done. No life, no knots, no rare metal. Marisol has to write the report and has faced the blank page for a day.
+- *Write “nothing”, with all the data.* The report has ninety pages of nothing, carefully measured. It saved eleven ships the trip.
+- *Write what it feels like to be there.* One page. Visitors have been coming ever since. They’re looking for nothing, and they find it.
+
+An empty result is still a result. An empty place is still a place.

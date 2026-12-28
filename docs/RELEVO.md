@@ -20,7 +20,7 @@ Copia esto en otra IA con acceso al repositorio:
 >
 > Empieza por el primer punto abierto de «Lo que sigue» en `PLAN-VIVO.md`.
 
-## Estado · 1.0.0
+## Estado · 1.1.0
 Qué está y qué no se ha probado: `REPORTE.md`.
 
 ## Mapa rápido
@@ -28,9 +28,9 @@ Qué está y qué no se ha probado: `REPORTE.md`.
 |---|---|
 | Cambiar una fase de vuelo | `src/40-vuelo.js`: `paso` calcula, `pinta` dibuja, `bot` la juega solo |
 | Agregar o mover niveles | `NIVELES` en `src/30-datos.js`. Son cien: si cambia el número, cambian historia, logros y anuncios |
-| Corregir la historia | `src/31-…` y `32-…`, siempre los dos. Después `node tools/historia.mjs` |
-| Traducir la historia | Copia `32-historia-en.js` a `32-historia-XX.js` con `HIST.XX`, y agrega `RECUERDOS.XX`. `LH()` la toma sola. Faltarían los textos que usan `X(es, en)` en `35-siempre.js` y `COSA`/`CUAL` en `60-pantallas.js` |
-| Agregar un dilema | `DILEMAS` en `src/35-siempre.js`: siete textos por idioma |
+| Corregir la historia | `src/31-…` y `32-…`, y `36-…`, siempre los tres. Después `node tools/historia.mjs` |
+| Traducir la historia | Copia `36-historia-pt.js` con el código del idioma: trae historia, recuerdos, dilemas, sucesos y nombres. Agrega ese idioma en `37-dilemas.js`, en `X` (`34-idiomas.js`) con sus llamadas, en `COSA`/`CUAL` y en la lista de `pruebas/rapida.mjs`, que revisa que nada falte |
+| Agregar un dilema | `src/37-dilemas.js`: siete textos por idioma |
 | Cambiar precios o colección | `COSMETICOS` en `src/30-datos.js` y su nombre en `NOM` |
 | Publicar | `docs/TIENDAS.md` |
 

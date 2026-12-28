@@ -2,7 +2,7 @@
 const ACC = {
   portada: () => ir('portada'), nombre: () => ir('nombre'), hub: () => { Juego.quita(); cierraD(); if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) { } ir('hub'); }, ajustes: () => ir('ajustes'), mapa: () => ir('mapa'), taller: () => ir('taller'), ceiba: () => ir('ceiba'), exped: () => ir('exped'), archivo: () => ir('archivo'), coleccion: () => ir('coleccion'), tienda: () => ir('tienda'),
   colonias: () => ir('colonia', S.colU || 'tierra'), colonia: m => ir('colonia', m),
-  empieza() { S.director = ($('#nom').value || '').trim().slice(0, 18) || X('Comandante', 'Commander'); guarda(); ir('nivel', 0); },
+  empieza() { S.director = ($('#nom').value || '').trim().slice(0, 18) || X('Comandante', 'Commander', 'Comandante'); guarda(); ir('nivel', 0); },
   nivel: n => ir('nivel', +n), linea: () => pasaLinea(), volar: () => empiezaVuelo(),
   pausa() { if (!Juego.f || Juego.f.fin) return; Juego.pausa = true; Son.empuje(0); dialogo('<h2>' + T('pausa') + '</h2><p class="gr2">' + T(Juego.f.guia) + '</p><div class="col">' + B('sigue', T('sigue'), 'gr', 'data-foco') + B('otraD', T('otra'), 'cl') + B('ayuD', T('ayuda') + ': ' + T('ay_' + S.aj.ayuda), 'cl') + B('hub', T('salir'), 'cl') + '</div>'); },
   sigue() { cierraD(); Juego.pausa = false; }, cierra: () => cierraD(),
@@ -12,7 +12,7 @@ const ACC = {
   siguiente() { const v = VUELO, i = v.nivel, sig = () => i === 99 ? (S.final ? ir('hub') : ir('final')) : ir('nivel', i + 1); v.pr && v.pr.nuevo ? (v.pr.nuevo = false, anuncio(sig)) : sig(); },
   trasAnuncio() { cierraD(); const f = SIGUE; SIGUE = null; f && f(); },
   dec(k) { const i = VUELO.nivel, o = VUELO.g.dec.op[+k]; if (!o || S.dec[i]) return; S.dec[i] = +k + 1; S.afin[o.a]++; S.xp += 10; guarda(); responde(o.r); revisaLogros(); },
-  dil(k) { const s = EXP; if (!s || s.ya) return; s.ya = 1; k = +k; S.afin[s.dil.af[k]]++; S.siempre.sis.push({ s: s.nombre, k: s.dil.id, o: k, v: s.v }); if (S.siempre.sis.length > 200) S.siempre.sis.shift(); S.siempre.n++; guarda(); const t = X(s.dil.es, s.dil.en); responde(rellena(t[k ? 5 : 3], s.v) + '\n' + rellena(t[6], s.v)); aviso(T('colonizado')); revisaLogros(); },
+  dil(k) { const s = EXP; if (!s || s.ya) return; s.ya = 1; k = +k; S.afin[s.dil.af[k]]++; S.siempre.sis.push({ s: s.nombre, k: s.dil.id, o: k, v: s.v }); if (S.siempre.sis.length > 200) S.siempre.sis.shift(); S.siempre.n++; guarda(); const t = Y(s.dil); responde(rellena(t[k ? 5 : 3], s.v) + '\n' + rellena(t[6], s.v)); aviso(T('colonizado')); revisaLogros(); },
   fin(k) { S.final = k; guarda(true); ir('epilogo', k); revisaLogros(); },
   signo(i) { const c = CON, q = c.q; if (c.no) return; const b = $$('.signo')[+i]; if (+i === q.buena) { c.no = 1; b.classList.add('si'); Son.toca('bien'); aviso(T('bien_c')); setTimeout(() => { c.no = 0; if (CON === c && pantalla === 'contacto') { c.n++; ronda(); } }, 750); } else { b.disabled = true; c.vidas--; Son.toca('mal'); vibra(40); if (c.vidas <= 0) { S.cuenta.caidas++; return ir('fallo', { motivo: 'm_contacto', minerales: 0 }); } aviso(T('mal_c')); const s = $('#ronda .sello'); s.textContent = (c.n + 1) + '/' + c.tot + ' · ' + '●'.repeat(c.vidas) + '○'.repeat(3 - c.vidas); } },
   sel(m) { selM = m; temporada(ORDEN.indexOf(m)); $$('.chips .chip').forEach(b => b.classList.toggle('on', b.dataset.a === 'sel:' + m)); ficha(); },

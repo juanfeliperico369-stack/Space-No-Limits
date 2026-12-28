@@ -1168,3 +1168,123 @@ Explorar también es quedarse quieto el tiempo suficiente.
 - *Que lo decida cuando quiera.* En el formulario escribió: «Pendiente». Lo aprobaron.
 
 El origen es un dato. Pertenecer se hace de a poco.
+
+**Tiempo de juego.** En Lumeco c un balón pateado tarda medio minuto en caer. Hay partido hoy, y hoy también había que calibrar la antena.
+- *Jugar el partido.* Quedó 0 a 0, porque nadie encontró el balón. Lo siguen buscando. La antena se calibró tarde y con agujas en las piernas.
+- *Calibrar la antena.* La antena quedó fina. Por ella oyeron, clarito, a Obed narrando un partido que no se jugó.
+
+El trabajo sostiene la vida. El juego recuerda para qué.
+
+**A la sombra.** Afuera hay −120 grados. Una roca grande da la única sombra de Lumeco c. Caben los tanques de semillas o la gente que repara el panel.
+- *La sombra para las semillas.* Repararon por turnos de diez minutos. Marisol dice que ya sabe qué siente una arepa.
+- *La sombra para la gente.* Perdieron un tanque de tres. Obed etiquetó el vacío con lo que tenía adentro, uno por uno.
+
+La sombra no alcanza para todo. Por eso conviene decir en voz alta para quién es.
+
+**Ponerle nombre.** Lumeco c es un nombre de catálogo. 90 personas quieren cambiarlo. Los mapas, los motores y los rescates usan el viejo.
+- *Que la gente lo bautice.* Ganó «Aquí». Las indicaciones ahora son muy confusas y nadie quiere volver a votar.
+- *Dejar el del catálogo.* Nadie se perdió. En las cartas a casa, eso sí, cada quien le dice de otra manera.
+
+Un nombre sirve para encontrar un lugar. A veces también para quedarse.
+
+**Fe de erratas.** Marisol descubre que el mapa de Lumeco tiene un error. Es suyo. Nadie más lo ha notado, y mañana le dan un premio por ese mapa.
+- *Anunciarlo hoy mismo.* Hubo ceremonia igual. El premio dice «por el mapa y por la corrección». La segunda parte está escrita más grande.
+- *Corregirlo en silencio y contarlo después.* El mapa quedó bien esa noche. El secreto duró un mes, y pesó más que el error.
+
+Equivocarse es parte del método. Decirlo también.
+
+**Una puerta cerrada.** Obed pide vivir a cien kilómetros de todos, en Lumeco c. No está triste, dice. Solo quiere oír qué pasa cuando nadie habla.
+- *Respetarlo y llevarle repuestos.* Cada mes deja afuera una lista de sonidos. En la última había uno nuevo: «ustedes, llegando».
+- *Pedirle que se quede cerca.* Se quedó, con una condición: una hora diaria de silencio para todos. Ya nadie la quiere quitar.
+
+Querer estar a solas no es irse. Pero hay que dejar encendida la radio.
+
+**La huella.** En una piedra de Lumeco c hay una espiral que nadie talló. El siguiente temblor la va a partir. Moverla también puede partirla.
+- *Moverla con cuidado.* Llegó en dos pedazos. En la rotura había otra espiral, más pequeña. Todavía se discute quién es hija de quién.
+- *Dejarla y copiar cada línea.* La copia tardó nueve horas. El temblor llegó a la décima. Ahora el dibujo es todo lo que hay, y por eso nadie lo dobla.
+
+Guardar algo es escoger cómo se va a perder.
+
+**El atajo.** Pasar entre Lumeco y su primer planeta ahorra dos meses. Tilde calcula un 97 % de que salga bien y se niega a redondear.
+- *Tomar el atajo.* Salió bien. Durante once minutos nadie habló. Obed dice que esos once minutos duraron los dos meses.
+- *Dar la vuelta larga.* En esos dos meses Marisol aprendió a tocar el tiple y Obed a pedirle que parara.
+
+Un 97 % se siente seguro hasta que uno mira a los que van en la nave.
+
+**Boleto de vuelta.** Marisol quiere volver a la Tierra. Es la única persona que entiende el reactor de Lumeco c. La nave sale en 90 horas.
+- *Que se vaya, con abrazo.* Dejó un manual de cuarenta páginas y su número de radio. Han llamado dos veces. Una era para saludar.
+- *Pedirle un mes más.* Se quedó el mes y enseñó a tres personas. En la despedida, las tres apagaron y prendieron el reactor a modo de aplauso.
+
+Nadie debería ser imprescindible. Es injusto para el lugar y peor para la persona.
+
+**La pared blanca.** La única pared lisa de Lumeco c sirve de pantalla para el telescopio. Esta mañana amaneció con un mural. Es bueno.
+- *Dejar el mural.* El telescopio proyecta en una sábana. Desde entonces los informes hablan de «la galaxia con dobladillo».
+- *Pintarla de blanco.* Obed pintó de blanco y firmó por debajo. Con cierta luz se alcanza a ver todo. Nadie lo ha reportado.
+
+Una pared útil y una pared querida pueden ser la misma. Hay que correr la sábana.
+
+**¿Qué hora es?.** El día de Lumeco c dura 31 horas. Medio equipo quiere vivir con ese sol. El otro medio, con el reloj de la isla.
+- *Vivir con el sol de aquí.* Los cumpleaños se volvieron un problema de álgebra. Marisol cumplió dos veces y pidió dos tortas.
+- *Conservar la hora de la isla.* Desayunan de noche la mitad de las veces. A cambio, cuando llaman a casa, allá también están despiertos.
+
+La hora es un acuerdo. Lo difícil no es el reloj: es con quién.
+
+**El que cuida.** Un dron viejo lleva siglos regando un jardín que ya no existe en Lumeco c. Riega arena, con mucho cuidado.
+- *Sembrarle algo.* Brotaron tres matas. El dron dio una vuelta que no estaba en su programa. Tilde dice que fue un error. No lo dice muy segura.
+- *Apagarlo y estudiarlo.* En la memoria guardaba el nombre de cada flor. Marisol las está dibujando a partir de la descripción.
+
+Cuidar algo que ya no está parece inútil. Hasta que alguien llega con semillas.
+
+**Lo que se debe.** La nave vecina pide prestado el filtro de repuesto. La última vez no lo devolvieron. Esta vez van 90 personas a bordo.
+- *Prestarlo otra vez.* Lo devolvieron limpio, con el anterior y una caja de mangos. Los mangos venían con una disculpa larga.
+- *Prestarlo, pero con Obed a cuidarlo.* Obed volvió a las dos semanas con el filtro, tres recetas y un apodo que no quiere explicar.
+
+Confiar por segunda vez no es olvidar. Es llevar la cuenta y prestar igual.
+
+**Para abrir en cien años.** Van a enterrar una caja en Lumeco c. Queda espacio para una sola cosa más: el registro completo de la misión o una grabación de la cena de anoche.
+- *El registro.* Quien la abra sabrá la presión exacta de cada tanque. Marisol escondió una servilleta entre las hojas.
+- *La cena.* Se oyen platos, una discusión por el ají y a Obed riéndose. El dato más preciso es la risa.
+
+Del pasado se busca qué pasó. Se agradece saber cómo sonaba.
+
+**El puerto.** El mejor sitio para el puerto de Lumeco c es una bahía donde algo brilla de noche. Con el puerto llegarían medicinas en días, no en meses.
+- *Buscar otra bahía.* La otra queda más lejos y tiene peor viento. El primer barco llegó tarde y entró a oscuras, por cortesía.
+- *Construir y apagar las luces de noche.* El puerto trabaja de día. De noche los barcos esperan afuera, y la bahía los alumbra a ellos.
+
+Llegar a un lugar vivo es como entrar a una casa: hay horas y hay zapatos.
+
+**El zumbido.** Hay un zumbido en el casco desde que llegaron a Lumeco. No daña nada. Marisol no duerme. Obed duerme mejor que nunca.
+- *Encontrarlo y arreglarlo.* Era un tornillo flojo, del tamaño de una lenteja. Obed lo carga en el bolsillo y lo hace sonar antes de acostarse.
+- *Dejarlo y cambiar los camarotes.* Marisol se mudó al otro extremo. Al mes confesó que también lo extrañaba.
+
+El mismo ruido puede ser estorbo y compañía. Conviene preguntar antes de apretar el tornillo.
+
+**Cuatro minutos.** El eclipse de Lumeco c dura cuatro minutos y no se repite en 90 años. Alguien tiene que quedarse adentro, vigilando el aire.
+- *Sortear quién se queda.* Le tocó a Obed. Los demás le narraron todo por radio, a gritos y al mismo tiempo. No entendió nada. Dice que fue el mejor lugar.
+- *Que Tilde vigile sola.* Tilde vigiló. Después pidió, por primera vez, que le contaran a qué se parecía.
+
+Hay cosas que solo se ven completas entre varios, incluido el que no pudo mirar.
+
+**El último ají.** Queda un frasco del ají de la isla. Marisol quiere abrirlo hoy, porque sí. Obed quiere analizarlo para poder repetirlo.
+- *Abrirlo hoy.* Duró once minutos. Hubo llanto, y no todo era por el picante. Alguien guardó el frasco para olerlo.
+- *Analizarlo primero.* La copia salió idéntica en el laboratorio y distinta en la mesa. Le falta la terraza, dicen.
+
+Hay sabores que son una fórmula y una tarde. La fórmula es la mitad fácil.
+
+**El que viene detrás.** Otra nave seguirá la ruta de Umbral a Lumeco. Pueden dejarle el mapa con todo marcado o solo con los peligros.
+- *Todo marcado.* Llegaron sin un susto. En su bitácora dice: «Precioso. Como en el mapa». Tilde no supo si era un elogio.
+- *Solo los peligros.* Se demoraron el doble y encontraron un arco de hielo que ustedes no vieron. Le pusieron el nombre de Marisol.
+
+Ayudar es quitar piedras del camino. No es caminarlo por el otro.
+
+**Las cometas.** El viento de Lumeco c mueve las turbinas. También trae unas cosas livianas, como cometas, que se enredan en las aspas.
+- *Parar las turbinas cuando pasan.* Pasan dos veces al día. Son las dos horas en que todos salen a mirar, sin luz y sin prisa.
+- *Moverlas adonde no pasen.* El sitio nuevo da menos energía. Una cometa fue hasta allá, miró las turbinas quietas y se devolvió.
+
+El viento ya tenía usuarios. Se puede llegar segundo con educación.
+
+**Aquí no hay nada.** Terminan de estudiar Lumeco c. No hay vida, ni nudos, ni metal raro. Marisol tiene que escribir el informe y lleva un día frente a la hoja.
+- *Escribir «nada» con todos los datos.* El informe tiene noventa páginas de nada, medida con cuidado. Le ahorró el viaje a once naves.
+- *Escribir qué se siente estar ahí.* Una sola página. Desde entonces llegan visitantes que no buscan nada, y lo encuentran.
+
+Un resultado vacío sigue siendo un resultado. Un lugar vacío sigue siendo un lugar.

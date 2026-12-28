@@ -1,6 +1,6 @@
-# Reporte de actualidad · 28 de diciembre de 2026 · versión 1.0.0
+# Reporte de actualidad · 28 de diciembre de 2026 · versión 1.1.0
 
-**Está:** el juego entero, en HTML, APK y AAB firmadas, y para PC. Página lista para publicar. Historia completa en español e inglés.
+**Está:** el juego entero, en HTML, APK y AAB firmadas, y para PC. Página lista para publicar. Historia completa en español, inglés y portugués; el portugués no lo ha revisado un hablante nativo.
 
 **Se comprobó**
 - Los cien niveles, con tres variantes cada uno, jugados por el piloto automático: todos los niveles de vuelo tienen salida. En una de 330 corridas perdió, y ese nivel pasó en las otras dos.
