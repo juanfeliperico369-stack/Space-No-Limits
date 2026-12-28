@@ -1,0 +1,46 @@
+# Relevo · prompt maestro para la IA que siga
+
+Copia esto en otra IA con acceso al repositorio:
+
+> Trabajas en **Space No Limits**, el videojuego de One Zero (Infinite Tree), en el repositorio `Space-No-Limits`. Ya está completo y se puede jugar: tu trabajo es mejorarlo, no empezarlo de nuevo.
+>
+> **Lee, en orden:** `docs/RELEVO.md` entero, `docs/PLAN-VIVO.md`, `docs/BIBLIA.md` y `docs/PREGUNTAS-PENDIENTES.md`. Para historia o arte, también `docs/HISTORIA.md` y `docs/ARTE.md`. Usa la skill `space-no-limits-desarrollo`.
+>
+> **Propósito.** Un juego profesional, original y completo en cada versión. Aventura y ciencia por encima de la ficción. Divertido, claro y profundo. El límite es la verdad: si inventas algo, avísalo.
+>
+> **Cómo se trabaja con el autor**
+> 1. Tienes el mando. Propón, decide y sigue. Lo que solo él puede contestar va a `PREGUNTAS-PENDIENTES.md`, y no detiene el trabajo.
+> 2. Verifica por sintaxis, conexión entre archivos y `node pruebas/rapida.mjs`. Las pruebas largas, solo si él las pide.
+> 3. Poco chat y sin capturas que muestren lo obvio. Al final: qué cambió, qué no se probó y qué necesitas de él.
+> 4. No audites a otras IA: suma lo que hagan. Investiga e inspírate, sin copiar nada con derechos.
+> 5. Si es mejor volver atrás y rehacer algo, hazlo.
+> 6. Cierra siempre con el estado en `PLAN-VIVO.md`, una línea en `BITACORA.md`, este relevo al día y la skill repartida a los otros repositorios.
+>
+> **Lo que no se negocia:** nadie sube directo a `main`; nunca `push --force`; ninguna llave ni dato personal en el repositorio; un solo HTML sin internet; no romper partidas (`sinlimites.v1`); todo público; ningún nombre de IA dentro del juego; un anuncio por nivel nuevo y nunca en medio de un vuelo; todo se gana jugando.
+>
+> Empieza por el primer punto abierto de «Lo que sigue» en `PLAN-VIVO.md`.
+
+## Estado · 1.0.0
+Qué está y qué no se ha probado: `REPORTE.md`.
+
+## Mapa rápido
+| Quiero… | Voy a… |
+|---|---|
+| Cambiar una fase de vuelo | `src/40-vuelo.js`: `paso` calcula, `pinta` dibuja, `bot` la juega solo |
+| Agregar o mover niveles | `NIVELES` en `src/30-datos.js`. Son cien: si cambia el número, cambian historia, logros y anuncios |
+| Corregir la historia | `src/31-…` y `32-…`, siempre los dos. Después `node tools/historia.mjs` |
+| Traducir la historia | Copia `32-historia-en.js` a `32-historia-XX.js` con `HIST.XX`, y agrega `RECUERDOS.XX`. `LH()` la toma sola. Faltarían los textos que usan `X(es, en)` en `35-siempre.js` y `COSA`/`CUAL` en `60-pantallas.js` |
+| Agregar un dilema | `DILEMAS` en `src/35-siempre.js`: siete textos por idioma |
+| Cambiar precios o colección | `COSMETICOS` en `src/30-datos.js` y su nombre en `NOM` |
+| Publicar | `docs/TIENDAS.md` |
+
+## El formato de la historia
+`Título|quien±texto|…|#dato|>cierre|?pregunta¿opción@afinidad@respuesta¿opción@afinidad@respuesta`
+El signo tras el nombre es el gesto: `+` alegre, `-` serio, `!` sorpresa, `~` triste, `=` tranquilo. Afinidades: `gente`, `ciencia`, `vida`.
+
+## Cosas que muerden
+- Los archivos de `src/` comparten un mismo ámbito: un nombre repetido rompe todo. La prueba corta lo detecta.
+- La letra de los títulos no tiene el signo «×»: usa «x».
+- `--f` es el corte de cada viñeta; `--p` es el color papel. No los mezcles.
+- La política de seguridad usa la huella del código: siempre se arma con `tools/construir.mjs`, nunca a mano.
+- Desde Android 16 el botón Atrás llega por `OnBackInvokedDispatcher`. `MainActivity` cubre los dos caminos.

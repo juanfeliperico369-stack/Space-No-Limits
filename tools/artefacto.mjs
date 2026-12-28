@@ -1,0 +1,3 @@
+// Versión para publicar como página privada en claude.ai: sin política propia, porque la pone el sitio. → dist/artefacto/index.html
+import fs from 'node:fs'; import { arma } from './construir.mjs';
+fs.mkdirSync('dist/artefacto', { recursive: true }); fs.writeFileSync('dist/artefacto/index.html', arma('web').replace(/<meta http-equiv="Content-Security-Policy"[^>]*>/, '').replace('</title>', '</title>\n<meta name="claude:search" content="Space No Limits, juego espacial en forma de cómic: despegar, orbitar con gravedad real, aterrizar, explorar, descifrar nudos y construir colonias en diez mundos. Cien niveles con historia y expediciones sin fin. Comic-style space flight and colony game, similar in spirit to rocket and orbit simulators.">'));

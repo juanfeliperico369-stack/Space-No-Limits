@@ -1,0 +1,76 @@
+# Biblia de Space No Limits · 1.0
+
+**En una frase:** desde una isla del Caribe, una agencia pequeña y terca lleva gente a diez mundos, y descubre que alguien hizo ese viaje antes.
+**El tema:** sin límites hasta entender que los mejores límites son los que uno escoge.
+**Cómo se siente:** el vuelo exige pulso; lo demás se toma con calma.
+
+## 1. La vuelta del juego
+Un nivel son unas líneas de diálogo, una a dos fases de juego, una recompensa, un dato real y a veces una decisión. Lo ganado va al taller, a las colonias y a la Ceiba. Eso ayuda en el siguiente vuelo.
+
+| Fase | Qué se hace | Dónde está la destreza |
+|---|---|---|
+| Ascenso | Subir y soltar tramos | Soltar en la franja justa; las perfectas se encadenan |
+| Órbita | Empujar poco, con gravedad real | Leer la línea de puntos y usar los planetas como honda |
+| Aterrizaje | Frenar y posarse | Pistas más angostas valen más |
+| Superficie | Recoger muestras con el aire contado | Ruta, eco y salto |
+| Acople | Entrar despacio al puerto | La inercia: lo que se empuja, sigue |
+| Campo | Esquivar, disparar, cargar el pulso | Dos encuentros grandes |
+| Contacto | Descifrar nudos | Lógica: cuentas, giros, sumas y palabras |
+| Colonia | Construir en 36 lotes | Lo que queda al lado importa |
+
+**Dificultad:** sube del nivel 1 al 100. Tres golpes o más de margen según el casco. Perder no quita nada: se repite solo la fase fallida y queda la mitad del material.
+
+## 2. Economía
+- **Créditos:** niveles, talleres y puertos. **Ciencia:** laboratorios y antenas. **Material:** cristales y minas.
+- **Colonia:** la energía y el aire deben cubrir a la gente. El ánimo cambia la producción. Los paneles rinden según la luz real de cada mundo: en Titán casi nada.
+- **Vecinos que suman:** parque y domo, agua y huerto, antena y laboratorio, mina y taller, puerto y mina. Mina y reactor junto a un domo quitan ánimo.
+- **Rutas:** dan energía, aire, ánimo y producción a las dos puntas.
+- **Mejoras:** seis, de ocho niveles. **La Ceiba:** siete piezas llegan con la historia y cinco se construyen.
+
+## 3. El mundo y su gente
+| Quién | Quiere | Necesita |
+|---|---|---|
+| **Inés Valdelamar**, comandante | Ir más lejos | Aprender a volver |
+| **Teo Arrieta**, ingeniero | Que nada falle | Aceptar que algo va a fallar |
+| **Noor Haddad**, exobióloga | Hallar vida | Dejarla en paz |
+| **Kenji Sorano**, matemático sordo | Entender los nudos | Que lo entiendan a él |
+| **Lía**, once años en 2041 | Contestar la señal | Decidir por sí misma; comanda desde la temporada 7 |
+| **Tilde**, inteligencia de a bordo | Ser útil | Decir qué sabe y qué no |
+| **Aurelio Brandt**, Consorcio Meridiano | Ganar la carrera | Perdonarse |
+| **Los Lentos**, en el mar de Europa | Que no los apuren | — |
+| **Las Hilanderas** | Que alguien responda distinto | Se callaron cuando todas estuvieron de acuerdo |
+
+**La única licencia:** el Hilo, que une mundos sin esperar años. Todo lo demás respeta la física conocida o avisa en el dato de cada nivel.
+**La línea del tiempo:** 2041 a 2084, diez temporadas. La historia completa, para leer: `HISTORIA.md`.
+
+## 4. Voz
+Frases cortas, humor seco, cariño sin sermón. Nadie explica lo que siente si lo puede hacer. Español de Colombia para todo público. Ninguna marca ajena.
+
+## 5. Arte
+Tinta gruesa, medias tintas y tres colores por temporada. Las reglas están en `ARTE.md`.
+
+## 6. Las ediciones
+| Edición | Dónde | Qué cambia |
+|---|---|---|
+| `web` | Página y HTML | Todo desbloqueado, un anuncio por nivel nuevo, donación |
+| `libre` | Android y iPhone | Se gana jugando o se compra; un anuncio por nivel nuevo |
+| `completa` | PC | Pagada, sin anuncios ni tienda |
+
+## 7. El código
+`src/` se une en orden de nombre dentro de un solo HTML.
+
+| Archivo | Qué tiene |
+|---|---|
+| `00-base.js` | Azar con semilla, guardado, controles, sonido y música compuesta en vivo |
+| `10-tinta.js` | Todo el dibujo: naves, trajes, planetas 3D, escenas y retratos |
+| `30-datos.js` | Mundos, niveles, economía, colección y logros |
+| `31` y `32` | Historia en español e inglés |
+| `33-recuerdos.js`, `34-idiomas.js` | Recuerdos y textos de menú |
+| `35-siempre.js` | Sistemas procedurales, dilemas, sucesos y nombres |
+| `40-vuelo.js` | Las seis fases, su piloto automático y los nudos |
+| `60-pantallas.js` | Pantallas |
+| `70-principal.js` | Acciones, entradas y bucle |
+
+**Guardado:** `localStorage`, clave `sinlimites.v1`. `une()` completa lo que falte de partidas viejas: nunca cambies el significado de un campo.
+**Velocidad:** pasos fijos de 1/60 s. En un equipo lento baja la resolución; si no alcanza, el juego puede frenar un poco pero nunca se acelera.
+**Seguridad:** la página prohíbe toda conexión externa y solo corre su propio código. Una partida importada se limpia antes de usarla.

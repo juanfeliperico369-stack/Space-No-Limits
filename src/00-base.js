@@ -36,10 +36,12 @@ const E = { x: 0, y: 0, a: false, b: false, aP: false, bP: false };
 const Tecla = {}, Toque = { x: 0, y: 0, a: false, b: false, id: null, ox: 0, oy: 0 };
 let antesA = false, antesB = false, ultimoControl = 'toque';
 const ALT = { izq: 'KeyA', der: 'KeyD', arr: 'KeyW', aba: 'KeyS', a: 'Enter', b: 'ShiftLeft' };
+let sinMando = false; // dentro de otra página el navegador puede prohibir el mando: se intenta una vez y se sigue sin él
+function mandos() { if (sinMando || !navigator.getGamepads) return []; try { return [...navigator.getGamepads()]; } catch (e) { sinMando = true; return []; } }
 function leeControles() {
   const k = S.aj.teclas, p = n => Tecla[k[n]] || Tecla[ALT[n]];
   let x = (p('der') ? 1 : 0) - (p('izq') ? 1 : 0) + Toque.x, y = (p('aba') ? 1 : 0) - (p('arr') ? 1 : 0) + Toque.y, a = p('a') || Toque.a, b = p('b') || Toque.b;
-  const gs = navigator.getGamepads ? navigator.getGamepads() : [];
+  const gs = mandos();
   for (const g of gs) if (g && g.connected) {
     const z = v => Math.abs(v) > .18 ? v : 0, bt = i => g.buttons[i] && g.buttons[i].pressed;
     x += z(g.axes[0] || 0) + (bt(15) ? 1 : 0) - (bt(14) ? 1 : 0); y += z(g.axes[1] || 0) + (bt(13) ? 1 : 0) - (bt(12) ? 1 : 0);
