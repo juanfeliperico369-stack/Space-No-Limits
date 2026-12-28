@@ -1,0 +1,8 @@
+dist/
+node_modules/
+*.keystore
+*.jks
+*.p12
+PRIVADO/
+android/obra/
+.DS_Store
