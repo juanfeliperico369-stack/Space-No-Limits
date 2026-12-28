@@ -2,7 +2,7 @@
 const ACC = {
   portada: () => ir('portada'), nombre: () => ir('nombre'), hub: () => { Juego.quita(); cierraD(); if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) { } ir('hub'); }, ajustes: () => ir('ajustes'), mapa: () => ir('mapa'), taller: () => ir('taller'), ceiba: () => ir('ceiba'), exped: () => ir('exped'), archivo: () => ir('archivo'), coleccion: () => ir('coleccion'), tienda: () => ir('tienda'),
   colonias: () => ir('colonia', S.colU || 'tierra'), colonia: m => ir('colonia', m),
-  empieza() { S.director = ($('#nom').value || '').trim().slice(0, 18) || X('Comandante', 'Commander', 'Comandante'); guarda(); ir('nivel', 0); },
+  empieza() { S.director = ($('#nom').value || '').trim().slice(0, 18) || X('Comandante', 'Commander', 'Comandante', 'Commandant', 'Comandante'); guarda(); ir('nivel', 0); },
   nivel: n => ir('nivel', +n), linea: () => pasaLinea(), volar: () => empiezaVuelo(),
   pausa() { if (!Juego.f || Juego.f.fin) return; Juego.pausa = true; Son.empuje(0); dialogo('<h2>' + T('pausa') + '</h2><p class="gr2">' + T(Juego.f.guia) + '</p><div class="col">' + B('sigue', T('sigue'), 'gr', 'data-foco') + B('otraD', T('otra'), 'cl') + B('ayuD', T('ayuda') + ': ' + T('ay_' + S.aj.ayuda), 'cl') + B('hub', T('salir'), 'cl') + '</div>'); },
   sigue() { cierraD(); Juego.pausa = false; }, cierra: () => cierraD(),

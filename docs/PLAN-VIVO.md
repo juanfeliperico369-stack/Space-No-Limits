@@ -9,7 +9,7 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 | 1 | Investigación | Completado | Mercado, referencias, patentes, tiendas: `INVESTIGACION.md`, `LEGAL.md` |
 | 2 | Plan de trabajo | Completado | Este documento, la biblia, el negocio y el relevo |
 | 3 | Desarrollo principal | Completado | Seis fases de vuelo, contacto, colonias, mapa, taller, la Ceiba, cien niveles, tres finales, «Para siempre» |
-| 4 | Accesibilidad e inclusión | En proceso | Hecho: piloto automático, casco irrompible, velocidad, lectura en voz alta, contraste, texto, menos movimiento, zurdos, teclas, mando, nueve idiomas en los menús. Falta: la historia en seis idiomas y revisión de hablantes nativos |
+| 4 | Accesibilidad e inclusión | En proceso | Hecho: piloto automático, casco irrompible, velocidad, lectura en voz alta, contraste, texto, menos movimiento, zurdos, teclas, mando, nueve idiomas en los menús. Falta: la historia en ruso, japonés, chino e hindi y revisión de hablantes nativos |
 | 5 | Segundo desarrollo | No completado | Falta jugarlo con personas. Primeras ideas en `PROPUESTAS.md` |
 | 6 | Corrección de errores | En proceso | Corregidos los que salieron en la prueba automática y en la revisión visual. Falta probar en celulares reales |
 | 7 | Tercer desarrollo | No completado | Después de escuchar a los primeros jugadores |
@@ -38,7 +38,7 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 | Windows, Mac y Linux | En proceso: Linux armado y abierto; Windows y Mac los arma GitHub, sin probar |
 | iPhone y iPad | No completado: Apple exige un Mac con Xcode y cuenta de desarrollador. En el iPhone se juega desde la web |
 | Steam, Epic, Microsoft, Amazon, GOG | Del autor: abrir cuentas. La edición completa está lista |
-| Español principal y muy buenos idiomas | En proceso: menús en nueve; historia en español, inglés y portugués |
+| Español principal y muy buenos idiomas | En proceso: menús en nueve; historia en español, inglés, portugués, francés e italiano |
 | Todos los documentos | Completado: índice en el `README.md` |
 | Relevo, auditoría y skill para otras IA | Completado |
 | Repositorio privado | Del autor: Settings → General → Change visibility. Ver `ARCHIVO-PRIVADO.md` |
@@ -46,9 +46,9 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 ## Lo que sigue, en orden
 1. Jugar los primeros veinte niveles con cinco personas y anotar dónde se frenan.
 2. Probar la APK en un celular modesto y medir los cuadros por segundo.
-3. Traducir la historia al francés y al italiano; después ruso, japonés, chino e hindi.
+3. Traducir la historia al ruso, japonés, chino e hindi, con revisión de hablantes nativos.
 4. Anuncios y compras de verdad en Android, cuando existan las cuentas.
 5. Auditoría total por otra IA y correcciones.
 6. Página publicada, prueba cerrada en Google Play y, después, PC.
 
-Hecho en la 1.1.0: historia en portugués y veinte dilemas nuevos.
+Hecho en la 1.1.0: historia en portugués y veinte dilemas nuevos. En la 1.2.0: historia en francés e italiano.

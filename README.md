@@ -15,7 +15,7 @@ node pruebas/rapida.mjs     # comprueba textos y los cien niveles
 |---|---|
 | **Seguir el trabajo con otra IA** | [Relevo](docs/RELEVO.md) · [Plan vivo](docs/PLAN-VIVO.md) · [Skills](docs/SKILLS.md) |
 | Saber cómo está | [Reporte](docs/REPORTE.md) · [Bitácora](docs/BITACORA.md) |
-| Conocer el juego | [Biblia](docs/BIBLIA.md) · [Historia completa](docs/HISTORIA.md) · [Story in English](docs/STORY.md) · [Em português](docs/HISTORIA-PT.md) · [Arte](docs/ARTE.md) |
+| Conocer el juego | [Biblia](docs/BIBLIA.md) · [Historia completa](docs/HISTORIA.md) · [Story in English](docs/STORY.md) · [Em português](docs/HISTORIA-PT.md) · [En français](docs/HISTOIRE.md) · [In italiano](docs/STORIA.md) · [Arte](docs/ARTE.md) |
 | El negocio | [Negocio y lanzamiento](docs/NEGOCIO.md) · [Simulación](docs/SIMULACION.md) · [Comunidad](docs/COMUNIDAD.md) · [Investigación](docs/INVESTIGACION.md) |
 | Publicar | [Tiendas, llaves y secretos](docs/TIENDAS.md) · [Archivo privado](docs/ARCHIVO-PRIVADO.md) |
 | Protegerlo | [Derechos, patentes y copias](docs/LEGAL.md) · [Licencia](LICENSE) · [Seguridad](SECURITY.md) |

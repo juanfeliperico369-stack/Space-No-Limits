@@ -64,8 +64,8 @@ Tinta gruesa, medias tintas y tres colores por temporada. Las reglas están en `
 | `00-base.js` | Azar con semilla, guardado, controles, sonido y música compuesta en vivo |
 | `10-tinta.js` | Todo el dibujo: naves, trajes, planetas 3D, escenas y retratos |
 | `30-datos.js` | Mundos, niveles, economía, colección y logros |
-| `31`, `32` y `36` | Historia en español, inglés y portugués |
-| `37-dilemas.js` | Veinte dilemas más, en los tres idiomas |
+| `31`, `32`, `36`, `38` y `39` | Historia en español, inglés, portugués, francés e italiano |
+| `37-dilemas.js` | Veinte dilemas más; el francés y el italiano van en `38` y `39` |
 | `33-recuerdos.js`, `34-idiomas.js` | Recuerdos y textos de menú |
 | `35-siempre.js` | Sistemas procedurales, dilemas, sucesos y nombres |
 | `40-vuelo.js` | Las seis fases, su piloto automático y los nudos |
