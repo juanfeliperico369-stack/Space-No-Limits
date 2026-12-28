@@ -1,4 +1,7 @@
 # Instrucciones para agentes (Claude, Codex, Gemini, Antigravity, Cursor…) · Space No Limits
+
+> **Protocolo del autor (vale para toda IA y manda sobre lo viejo): `PROTOCOLO-AUTOR.md`.** Las skills del ecosistema están en `.claude/skills/` y `.agents/skills/`; cómo instalarlas en cada IA: `docs/SKILLS-ECOSISTEMA.md`.
+
 Lee en este orden:
 1. `docs/RELEVO.md`: el prompt de relevo, las reglas del autor y el mapa del código;
 2. `docs/PLAN-VIVO.md`: las fases y cada pedido con su estado;
