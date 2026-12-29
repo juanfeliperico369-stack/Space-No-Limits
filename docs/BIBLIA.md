@@ -1,4 +1,4 @@
-# Biblia de Space No Limits · 1.5
+# Biblia de Space No Limits · 1.6
 
 **En una frase:** desde una isla del Caribe, una agencia pequeña y terca lleva gente a diez mundos, y descubre que alguien hizo ese viaje antes.
 **El tema:** sin límites hasta entender que los mejores límites son los que uno escoge.
@@ -96,3 +96,8 @@ Tinta gruesa, medias tintas y tres colores por temporada. Las reglas están en `
 - **La decisión:** qué hacer con La Terca, el bote de Cira. Vuelve en la última noche.
 - **Guardado:** `S.isla = { est: {noche: estrellas}, dec: 0|1|2 }`. No cuenta para los cien niveles, ni para el rango de estrellas, ni para los anuncios.
 - **El tema:** cuidar la luz de otro también es ir lejos.
+
+## La libreta de Teo, de a dos y domingos de mar (1.6.0)
+- **La libreta:** desde la temporada 7, cada clase de vuelo tiene una hoja escrita por Teo con un consejo que sí sirve en el juego. Sale al margen del nivel, vuelve cuando se pierde y se junta en el archivo. Son dieciséis y una última. Si cambias una mecánica, revisa su hoja en `src/46-libreta.js`.
+- **De a dos:** una persona mueve y la otra acciona; en cada vuelo o reintento se cambian. Con dos mandos, cada uno hace solo lo suyo. El disparo deja de ser automático para que siempre haya trabajo. Se prende en Ajustes.
+- **Domingos de mar:** desde 2027 el reto del domingo tiene dos salidas en bote y un ascenso. Los retos anteriores no cambian.

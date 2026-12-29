@@ -20,7 +20,7 @@ Copia esto en otra IA con acceso al repositorio:
 >
 > Empieza por el primer punto abierto de «Lo que sigue» en `PLAN-VIVO.md`.
 
-## Estado · 1.5.0
+## Estado · 1.6.0
 Resumen de una página: `ESTADO.md`. Qué está y qué no se ha probado: `REPORTE.md`.
 
 ## Mapa rápido
@@ -32,6 +32,7 @@ Resumen de una página: `ESTADO.md`. Qué está y qué no se ha probado: `REPORT
 | Traducir la historia | Copia `39-historia-it.js` con el código del idioma: trae historia, recuerdos, los 32 dilemas, sucesos y nombres. Agrega ese idioma en `X` (`34-idiomas.js`) y sus llamadas, en `COSA`/`CUAL` y en `tools/historia.mjs`. La prueba corta lo toma sola y avisa si algo falta |
 | Agregar un eco de una decisión | `src/42-ecos.js`: nivel donde suena, `de` qué decisión viene y una línea por opción, en los cinco idiomas |
 | Tocar la expansión de la isla | `src/45-isla.js` (fases, textos en cinco idiomas y eco) y `src/44-mar.js` (la fase del mar: `faro`, `olas`, `remolque`). La prueba corta juega las diez noches |
+| Cambiar la libreta de Teo | `src/46-libreta.js`. Cada consejo describe una mecánica real: si la cambias, cambia la hoja |
 | Tocar retos, puntos o el fantasma | `src/43-retos.js`. El mismo código tiene que dar siempre el mismo reto: si cambias `reto()`, cambian los retos ya jugados |
 | Agregar un dilema | `src/37-dilemas.js`: siete textos por idioma |
 | Cambiar precios o colección | `COSMETICOS` en `src/30-datos.js` y su nombre en `NOM` |

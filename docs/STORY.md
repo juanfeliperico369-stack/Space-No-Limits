@@ -1226,6 +1226,29 @@ Cayo Ceiba, two years later. Inés came back. She says the coffee is still awful
 
 > The Apollo ships that came back from the Moon landed in the sea. A helicopter picked up each crew and took them to a ship that was waiting.
 
+---
+
+## Teo’s notebook
+
+- Drop the stage on yellow. On red it’s no longer engineering, it’s faith.
+- The planet does half the turn, free of charge. Push a little and let it work.
+- Seven worlds pulling at once. Don’t fight them all: wait, watch the dots, push a touch.
+- The wide pad forgives. The narrow one pays. Choose by how you slept.
+- With the parachute open, the wind is in charge. And there’s only one parachute. I’d ask twice.
+- The geyser rests three seconds and blows for almost two. Count out loud. I sing them.
+- In the dark, echo is your torch. Use it before you walk, not after you’re lost.
+- The guards only see straight ahead. Like my old workshop boss. Go round the back.
+- When it draws the circle on the ground, that’s your warning. More polite than most people.
+- Inside the dust you walk at half speed and breathe more. Go around: it’s shorter.
+- The drone always flies the same loop. Stand still, learn the loop, then go.
+- To go in slowly you have to brake early. Sounds obvious. I have a dent that says otherwise.
+- Don’t shoot just to shoot: go for the crystals. Each one charges your pulse.
+- The harvester aims at where you are. So don’t be there.
+- The guardian fires in circles. From far away the gaps are wide. Up close there are no gaps.
+- Knots aren’t my thing. Kenji says to look at what changes and what stays the same. Works for everything.
+
+**Last page.** If someone found this, I left it on the ship. Keep it. There are blank pages at the back. Don’t leave them that way.
+
 ## Beyond Umbral
 
 **Something green.** On the shore of Lumeco c there’s a stain that breathes. Marisol says it’s the first new life in years. Obed points out that one boot could contaminate it.

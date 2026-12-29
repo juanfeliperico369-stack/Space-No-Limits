@@ -29,7 +29,10 @@ function marca(v) {
 const hoyR = d => { const f = new Date(Date.now() - (d || 0) * 864e5), z = n => String(n).padStart(2, '0'); return f.getFullYear() + '-' + z(f.getMonth() + 1) + '-' + z(f.getDate()); };
 /** Un código corto y sin tildes: «Año nuevo» y «ANO NUEVO» son el mismo reto. */
 function codigoR(t) { t = String(t || '').trim().slice(0, 40); const c = t.normalize('NFD').toUpperCase().replace(/[^A-Z0-9-]/g, '').slice(0, 16); return c || (t ? 'X' + Math.floor(azar(t)() * 1e8).toString(36).toUpperCase() : ''); }
+/** Los domingos (desde 2027) el reto del día sale al mar de Cayo Ceiba. Los retos ya jugados no cambian. */
+const domingoR = c => /^\d{4}-\d\d-\d\d$/.test(c) && c >= '2027' && new Date(c + 'T12:00:00Z').getUTCDay() === 0;
 function reto(cod) {
+  if (domingoR(cod)) { const r = azar('reto:' + cod), n = 4; return { reto: cod, w: 0, mundo: MUNDOS.tierra, d: r.e(.3, .7), sem: r.i(1, 400000), mej: { motor: n, tanque: n, casco: n, timon: n, traje: n, laser: n }, fases: [{ tipo: 'mar', mod: r.de(['', 'faro']), cosa: r.de(['caja', 'tramo', 'farol']) }, { tipo: 'mar', mod: r.de(['olas', 'remolque']), cosa: 'bote' }, { tipo: 'asc', mod: '' }], g: null }; }
   const r = azar('reto:' + cod), w = r.i(0, 9), vistas = {}, l = r.mezcla(NIVELES[w].flat().filter(f => f.tipo !== 'con' && f.tipo !== 'col')).filter(f => vistas[f.tipo] ? false : vistas[f.tipo] = true).slice(0, 3), n = 4;
   return { reto: cod, w, mundo: MUNDOS[ORDEN[w]], d: r.e(.3, .7), sem: r.i(1, 400000), mej: { motor: n, tanque: n, casco: n, timon: n, traje: n, laser: n }, fases: l, g: null };
 }

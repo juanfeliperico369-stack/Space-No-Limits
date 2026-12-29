@@ -8,3 +8,4 @@
 - **2026‑12‑29 · 1.3.2.** El polvo deja ver los cristales; los botones redondos ya no parten palabras en ningún idioma; fotos nuevas de la página con la luz; `ESTADO.md`.
 - **2026‑12‑29 · 1.4.0.** Reto del día y reto con palabra, iguales para todos y sin servidor; puntos y marcas; vuelo fantasma a lápiz; las nueve decisiones de la historia vuelven más adelante; dos logros.
 - **2026‑12‑29 · 1.5.0.** Expansión «Los que se quedaron»: diez noches de tierra y mar en cinco idiomas, la fase del mar con cuatro maneras, tres personajes, la escena del muelle, una decisión que vuelve y un logro.
+- **2026‑12‑29 · 1.6.0.** La libreta de Teo (dieciséis consejos en cinco idiomas), jugar de a dos con cambio de papeles, domingos de mar en el reto del día y un logro.

@@ -50,6 +50,8 @@ Pedido del 29‑dic, «sigue mejorando y desarrollando más el juego»: Completa
 
 Expansión «Los que se quedaron» (el autor dijo sí el 29‑dic): Completado (1.5.0), diez noches de tierra y mar en cinco idiomas, con su propia manera de jugar.
 
+Pedido del 29‑dic, «sigue» (después de la 1.5.0): Completado (1.6.0), con la libreta de Teo, jugar de a dos y domingos de mar. Unir el PR sigue esperando un sí explícito.
+
 ## Lo que sigue, en orden
 1. Jugar los primeros veinte niveles con cinco personas y anotar dónde se frenan.
 2. Probar la APK en un celular modesto y medir los cuadros por segundo.

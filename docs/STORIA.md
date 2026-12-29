@@ -1226,6 +1226,29 @@ Cayo Ceiba, due anni dopo. Inés è tornata. Dice che il caffè è sempre orribi
 
 > Le navicelle Apollo tornate dalla Luna caddero in mare. Un elicottero recuperava ogni equipaggio e lo portava su una nave che lo stava aspettando.
 
+---
+
+## Il taccuino di Teo
+
+- Lo stadio si sgancia sul giallo. Sul rosso non è più ingegneria, è fede.
+- Il pianeta fa metà della curva, e gratis. Spingi poco e lascialo lavorare.
+- Sette mondi che tirano insieme. Non litigare con tutti: aspetta, guarda i puntini e spingi appena.
+- La pista larga perdona. Quella stretta paga. Scegli in base a come hai dormito.
+- Con il paracadute aperto comanda il vento. E di paracadute ce n’è uno solo. Io chiederei due volte.
+- Il geyser riposa tre secondi e soffia quasi due. Contali ad alta voce. Io li canto.
+- Al buio, l’eco è la torcia. Usala prima di camminare, non dopo esserti perso.
+- I guardiani vedono solo davanti. Come il mio capo in officina. Passa da dietro.
+- Quando disegna il cerchio per terra, ti ha già avvisato. Più educato di tanta gente.
+- Dentro la polvere si cammina a metà e si respira di più. Fai il giro: è più corto.
+- Il drone fa sempre lo stesso giro. Stai fermo, impara il giro e passa.
+- Per entrare piano bisogna frenare prima. Sembra ovvio. Ho un’ammaccatura che dice di no.
+- Non sparare tanto per sparare: vai a prendere i cristalli. Ognuno carica l’impulso.
+- La raccoglitrice mira dove sei. Allora non esserci.
+- La guardiana spara in cerchio. Da lontano i vuoti sono larghi. Da vicino non ce ne sono.
+- I nodi non sono il mio forte. Kenji dice di guardare cosa cambia e cosa resta uguale. Vale per tutto.
+
+**Ultima pagina.** Se qualcuno l’ha trovata, vuol dire che l’ho lasciata sulla nave. Tienila. In fondo ci sono pagine bianche. Non lasciarle così.
+
 ## Oltre Umbral
 
 **Qualcosa di verde.** Sulla riva di Lumeco c c’è una macchia che respira. Marisol dice che è la prima vita nuova da anni. Obed ricorda che basta uno stivale per contaminarla.

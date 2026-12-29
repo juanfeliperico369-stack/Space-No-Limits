@@ -1226,6 +1226,29 @@ Cayo Ceiba, dois anos depois. Inés voltou. Diz que o café continua horrível e
 
 > As naves Apollo que voltaram da Lua caíram no mar. Um helicóptero recolhia cada tripulação e a levava até um navio que estava esperando.
 
+---
+
+## A caderneta do Teo
+
+- O estágio se solta no amarelo. No vermelho já não é engenharia, é fé.
+- O planeta faz metade da curva, e de graça. Empurre pouco e deixe ele trabalhar.
+- Sete mundos puxando ao mesmo tempo. Não brigue com todos: espere, olhe os pontos e empurre um pouquinho.
+- A pista larga perdoa. A estreita paga. Escolha conforme dormiu.
+- Com o paraquedas aberto quem manda é o vento. E só tem um paraquedas. Eu perguntaria duas vezes.
+- O gêiser descansa três segundos e sopra quase dois. Conte em voz alta. Eu canto.
+- No escuro, o eco é a lanterna. Use antes de andar, não depois de se perder.
+- Os guardiões só enxergam para a frente. Como meu chefe da oficina. Passe por trás.
+- Quando ele desenha o círculo no chão, já avisou. Mais educado que muita gente.
+- Dentro da poeira se anda na metade e se respira mais. Dê a volta: é mais curto.
+- O drone dá sempre a mesma volta. Fique parado, aprenda a volta e passe.
+- Para entrar devagar é preciso frear antes. Parece óbvio. Tenho um amassado que diz que não.
+- Não atire por atirar: vá atrás dos cristais. Cada um carrega o pulso.
+- A coletora mira onde você está. Então não esteja lá.
+- A guardiã atira em círculo. De longe os vãos são grandes. De perto não há vãos.
+- Nós não são o meu forte. O Kenji diz para olhar o que muda e o que fica igual. Serve para tudo.
+
+**Última página.** Se alguém achou isto, é que ficou na nave. Fique com ela. Tem folhas em branco no fim. Não deixe assim.
+
 ## Além de Umbral
 
 **Algo verde.** Na margem de Lumeco c há uma mancha que respira. Marisol diz que é a primeira vida nova em anos. Obed lembra que basta uma bota para contaminá-la.

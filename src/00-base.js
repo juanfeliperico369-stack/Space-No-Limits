@@ -23,7 +23,7 @@ const NUEVA = () => ({
   col: {}, rutas: [], rec: {}, logros: {}, marcas: {}, retos: {}, retoDia: '', isla: { est: {}, dec: 0 }, fanR: [], cosm: {}, puesto: { nave: 'ceiba', traje: 'coral', estela: 'fuego', filtro: 'tinta' },
   afin: { ciencia: 0, vida: 0, gente: 0 }, dec: {}, sup: {}, siempre: { n: 0, sis: [], rep: 0 }, final: '', vistos: {}, todo: EDICION !== 'libre', compra: {},
   cuenta: { vuelos: 0, perfectas: 0, minerales: 0, caidas: 0, distancia: 0, tiempo: 0 }, visto: Date.now(),
-  aj: { idioma: '', luz: 'auto', luzT: '', musica: .5, efectos: .8, voz: false, vibra: true, tam: 1, contraste: false, quieto: false, zurdo: false, vel: 1, ayuda: 'no', invul: false, disparo: true, fantasma: true, avisos: false, fps: false, teclas: { izq: 'ArrowLeft', der: 'ArrowRight', arr: 'ArrowUp', aba: 'ArrowDown', a: 'Space', b: 'KeyX' } }
+  aj: { idioma: '', luz: 'auto', luzT: '', musica: .5, efectos: .8, voz: false, vibra: true, tam: 1, contraste: false, quieto: false, zurdo: false, vel: 1, ayuda: 'no', invul: false, disparo: true, dos: false, fantasma: true, avisos: false, fps: false, teclas: { izq: 'ArrowLeft', der: 'ArrowRight', arr: 'ArrowUp', aba: 'ArrowDown', a: 'Space', b: 'KeyX' } }
 });
 function une(b, g) { if (g && typeof g === 'object' && !Array.isArray(g)) for (const k of Object.keys(g)) { if (k === '__proto__') continue; b[k] = b[k] && typeof b[k] === 'object' && !Array.isArray(b[k]) ? une(b[k], g[k]) : g[k]; } return b; }
 let S = NUEVA();
@@ -41,14 +41,16 @@ function mandos() { if (sinMando || !navigator.getGamepads) return []; try { ret
 function leeControles() {
   const k = S.aj.teclas, p = n => Tecla[k[n]] || Tecla[ALT[n]];
   let x = (p('der') ? 1 : 0) - (p('izq') ? 1 : 0) + Toque.x, y = (p('aba') ? 1 : 0) - (p('arr') ? 1 : 0) + Toque.y, a = p('a') || Toque.a, b = p('b') || Toque.b;
-  const gs = mandos();
-  for (const g of gs) if (g && g.connected) {
+  const gs = mandos().filter(g => g && g.connected), par = S.aj.dos && gs.length > 1;
+  gs.forEach((g, j) => {
     const z = v => Math.abs(v) > .18 ? v : 0, bt = i => g.buttons[i] && g.buttons[i].pressed;
-    x += z(g.axes[0] || 0) + (bt(15) ? 1 : 0) - (bt(14) ? 1 : 0); y += z(g.axes[1] || 0) + (bt(13) ? 1 : 0) - (bt(12) ? 1 : 0);
-    a = a || bt(0) || bt(7); b = b || bt(1) || bt(2) || bt(6);
-  }
+    if (!par || j % 2 === turnoD) { x += z(g.axes[0] || 0) + (bt(15) ? 1 : 0) - (bt(14) ? 1 : 0); y += z(g.axes[1] || 0) + (bt(13) ? 1 : 0) - (bt(12) ? 1 : 0); }
+    if (!par || j % 2 !== turnoD) { a = a || bt(0) || bt(7); b = b || bt(1) || bt(2) || bt(6); }
+  });
   E.x = lim(x, -1, 1); E.y = lim(y, -1, 1); E.a = !!a; E.b = !!b; E.aP = E.a && !antesA; E.bP = E.b && !antesB; antesA = E.a; antesB = E.b;
 }
+/** De a dos: en cada fase cambian los papeles. Con dos mandos, uno solo mueve y el otro solo acciona. */
+let turnoD = 1; const solo = () => S.aj.disparo && !S.aj.dos;
 const vibra = p => { if (S.aj.vibra && navigator.vibrate) try { navigator.vibrate(p); } catch (e) { } };
 
 /* ---------- sonido: todo sintetizado, ningún archivo ---------- */

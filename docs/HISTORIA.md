@@ -1226,6 +1226,29 @@ Cayo Ceiba, dos años después. Inés volvió. Dice que el café sigue horrible 
 
 > Las naves Apolo que volvieron de la Luna cayeron al mar. A cada tripulación la recogía un helicóptero y la llevaba a un barco que la estaba esperando.
 
+---
+
+## La libreta de Teo
+
+- El tramo se suelta en amarillo. En rojo ya no es ingeniería, es fe.
+- El planeta hace la mitad de la curva, y gratis. Empuje poco y déjelo trabajar.
+- Siete mundos halando al tiempo. No pelee con todos: espere, mire los puntos y empuje un poquito.
+- La pista ancha perdona. La angosta paga. Escoja según cómo durmió.
+- Con el paracaídas abierto manda el viento. Y solo hay un paracaídas. Yo preguntaría dos veces.
+- El géiser descansa tres segundos y sopla casi dos. Cuéntelos en voz alta. Yo los canto.
+- En lo oscuro, el eco es la linterna. Úselo antes de caminar, no después de perderse.
+- Los guardianes solo ven hacia adelante. Como mi jefe del taller. Pase por detrás.
+- Cuando pinta el círculo en el suelo, ya avisó. Más educado que muchos.
+- Dentro del polvo se camina a la mitad y se respira más. Dé la vuelta: es más corto.
+- El dron da vueltas igual siempre. Quédese quieto, apréndase la vuelta y pase.
+- Para entrar despacio hay que frenar antes. Suena obvio. Tengo una abolladura que dice que no.
+- No dispare por disparar: vaya por los cristales. Cada uno le carga el pulso.
+- La recolectora apunta a donde usted está. Entonces no esté ahí.
+- La guardiana tira en círculo. De lejos los huecos son grandes. De cerca no hay huecos.
+- Los nudos no son mi fuerte. Kenji dice que mire qué cambia y qué se queda igual. Sirve para todo.
+
+**Última hoja.** Si alguien encontró esto, es que se me quedó en la nave. Quédesela. Tiene hojas en blanco al final. No las deje así.
+
 ## Más allá de Umbral
 
 **Algo verde.** En la orilla de Lumeco c hay una mancha que respira. Marisol dice que es la primera vida nueva en años. Obed recuerda que una bota basta para contaminarla.

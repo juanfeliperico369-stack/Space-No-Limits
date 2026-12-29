@@ -1226,6 +1226,29 @@ Cayo Ceiba, deux ans plus tard. Inés est revenue. Elle dit que le café est tou
 
 > Les vaisseaux Apollo revenus de la Lune se sont posés en mer. Un hélicoptère récupérait chaque équipage et l’emmenait vers un navire qui l’attendait.
 
+---
+
+## Le carnet de Teo
+
+- L’étage se largue au jaune. Au rouge, ce n’est plus de l’ingénierie, c’est de la foi.
+- La planète fait la moitié du virage, gratuitement. Poussez un peu et laissez-la travailler.
+- Sept mondes qui tirent en même temps. Ne luttez pas contre tous : attendez, regardez les points, poussez un rien.
+- La piste large pardonne. L’étroite paie. Choisissez selon votre nuit.
+- Parachute ouvert, c’est le vent qui commande. Et il n’y a qu’un parachute. Moi, je demanderais deux fois.
+- Le geyser se repose trois secondes et souffle presque deux. Comptez à voix haute. Moi, je les chante.
+- Dans le noir, l’écho est votre lampe. Servez-vous-en avant de marcher, pas une fois perdu.
+- Les gardiens ne voient que devant eux. Comme mon chef d’atelier. Passez par derrière.
+- Quand il dessine le cercle au sol, il a prévenu. Plus poli que bien des gens.
+- Dans la poussière, on marche deux fois moins vite et on respire plus. Faites le tour : c’est plus court.
+- Le drone fait toujours la même ronde. Restez immobile, apprenez la ronde et passez.
+- Pour entrer doucement, il faut freiner avant. Ça paraît évident. J’ai une bosse qui dit le contraire.
+- Ne tirez pas pour tirer : allez chercher les cristaux. Chacun recharge l’impulsion.
+- La récolteuse vise l’endroit où vous êtes. Alors n’y soyez pas.
+- La gardienne tire en cercle. De loin, les trous sont larges. De près, il n’y en a pas.
+- Les nœuds, ce n’est pas mon fort. Kenji dit de regarder ce qui change et ce qui reste pareil. Ça marche pour tout.
+
+**Dernière page.** Si quelqu’un a trouvé ceci, c’est que je l’ai oublié dans le vaisseau. Gardez-le. Il reste des pages blanches à la fin. Ne les laissez pas comme ça.
+
 ## Au-delà d’Umbral
 
 **Quelque chose de vert.** Au bord de l’eau, sur Lumeco c, une tache respire. Pour Marisol, c’est la première vie nouvelle depuis des années. Obed rappelle qu’une seule botte suffit à la contaminer.

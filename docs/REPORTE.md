@@ -1,4 +1,4 @@
-# Reporte de actualidad · 29 de diciembre de 2026 · versión 1.5.0
+# Reporte de actualidad · 29 de diciembre de 2026 · versión 1.6.0
 
 **Está:** el juego entero, en HTML, APK y AAB firmadas, y para PC. Página lista para publicar. Historia completa en español, inglés, portugués, francés e italiano. Ninguna traducción la ha revisado un hablante nativo.
 
@@ -15,6 +15,8 @@
 - Diversión y dificultad con personas. El piloto demuestra que se puede ganar, no que sea justo ni divertido.
 - Los textos en francés, portugués, italiano, ruso, japonés, chino e hindi por hablantes nativos.
 - Consumo de batería y fluidez en equipos modestos.
+
+**Libreta, de a dos y domingos de mar (1.6.0).** Comprobado en Chromium y con dos mandos simulados. No se ha jugado con dos personas ni con mandos de verdad.
 
 **Los que se quedaron (1.5.0).** Diez noches jugadas por el piloto, 36 vuelos de 36. Los diez datos reales se buscaron en la web y coinciden con las fuentes; un detalle, que los cohetes del transbordador bajaban en paracaídas, es conocimiento general y no salió en la búsqueda. La dificultad del mar no la ha probado una persona.
 
