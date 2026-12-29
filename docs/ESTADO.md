@@ -9,7 +9,7 @@
 | Idiomas | En proceso | Menús en nueve; historia en español, inglés, portugués, francés e italiano. Sin revisar por hablantes nativos |
 | Accesibilidad | En proceso | Todo lo planeado está puesto. Falta probar lector de pantalla y mando reales |
 | Android | En proceso | APK y AAB firmadas y verificadas. Sin probar en un celular |
-| Windows, Mac y Linux | En proceso | Linux se abrió en la 1.0. Windows y Mac se arman, sin abrir |
+| Windows, Mac y Linux | En proceso | Linux se abrió en la 1.3.2, sin errores. Windows y Mac (Apple Silicon) armados e íntegros, sin abrir y sin firma de tienda |
 | iPhone y iPad | No completado | Se juega desde la web. La app necesita un Mac y cuenta de Apple |
 | Página oficial | En proceso | Lista. Se publica al unir el PR a `main`, si Pages está activo |
 | Anuncios y compras | No completado | Pantallas y conexión listas. Faltan las cuentas del autor |
