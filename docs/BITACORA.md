@@ -6,3 +6,4 @@
 - **2026‑12‑29 · 1.3.0.** Luz con volumen en los diez mundos, planetas con relieve y atmósfera, nebulosas, ajuste de gráficos en nueve idiomas y respaldo plano.
 - **2026‑12‑29 · 1.3.1.** Las colonias también tienen luz: suelo del mundo, sombras, reactores que brillan y ventanas encendidas de noche. Los cristales llevan orla de papel para distinguirse en Titán.
 - **2026‑12‑29 · 1.3.2.** El polvo deja ver los cristales; los botones redondos ya no parten palabras en ningún idioma; fotos nuevas de la página con la luz; `ESTADO.md`.
+- **2026‑12‑29 · 1.4.0.** Reto del día y reto con palabra, iguales para todos y sin servidor; puntos y marcas; vuelo fantasma a lápiz; las nueve decisiones de la historia vuelven más adelante; dos logros.

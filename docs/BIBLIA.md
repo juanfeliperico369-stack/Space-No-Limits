@@ -76,3 +76,10 @@ Tinta gruesa, medias tintas y tres colores por temporada. Las reglas están en `
 **Guardado:** `localStorage`, clave `sinlimites.v1`. `une()` completa lo que falte de partidas viejas: nunca cambies el significado de un campo.
 **Velocidad:** pasos fijos de 1/60 s. En un equipo lento baja la resolución; si no alcanza, el juego puede frenar un poco pero nunca se acelera.
 **Seguridad:** la página prohíbe toda conexión externa y solo corre su propio código. Una partida importada se limpia antes de usarla.
+
+## Retos, marcas y fantasma (1.4.0)
+- **Reto del día:** tres vuelos de un mismo mundo, sacados de los de la campaña. La nave tiene las mismas mejoras para todos (nivel 4). La fecha o la palabra decide todo.
+- **Puntos por vuelo:** 1000 por estrella, hasta 600 por rapidez (baja 4 por segundo), 10 por cristal, −120 por golpe. Cada reintento resta 250.
+- **Premio:** una vez al día. No hay racha que se pierda: se cuentan días jugados, no días seguidos, y los anteriores se pueden jugar.
+- **Fantasma:** el mejor vuelo propio, a lápiz. Se guarda aparte de la partida. Se apaga en Ajustes.
+- **Ecos:** cada decisión de la historia vuelve una vez, en otro nivel, en boca de alguien.

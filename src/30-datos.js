@@ -84,7 +84,7 @@ const LOGROS = {
   minerales500: () => S.cuenta.minerales >= 500, caida10: () => S.cuenta.caidas >= 10, vuelos100: () => S.cuenta.vuelos >= 100, mejora8: () => Object.values(S.mejoras).some(n => n >= 8), mejoraT: () => Object.values(S.mejoras).every(n => n >= 8),
   vecinos20: () => Object.values(S.col).reduce((a, c) => a + c.pob, 0) >= 20, vecinos100: () => Object.values(S.col).reduce((a, c) => a + c.pob, 0) >= 100, red3: () => S.rutas.length >= 3, red9: () => S.rutas.length >= 9, feliz: () => Object.values(S.col).some(c => c.pob >= 12 && c.moral >= 90),
   recuerdos10: () => nRec() >= 10, recuerdos40: () => nRec() >= 40, contacto8: () => (S.cuenta.contactos || 0) >= 8, supernave: () => PIEZAS.every(p => tienePieza(p)), siempre10: () => S.siempre.n >= 10, siempre50: () => S.siempre.n >= 50,
-  vida: () => S.afin.vida >= 10, ciencia: () => S.afin.ciencia >= 10, gente: () => S.afin.gente >= 10, final: () => !!S.final
+  vida: () => S.afin.vida >= 10, ciencia: () => S.afin.ciencia >= 10, gente: () => S.afin.gente >= 10, retos7: () => (S.cuenta.retos || 0) >= 7, eco3: () => Object.keys(ECOS).filter(i => S.nivel > +i && S.dec[ECOS[i].de]).length >= 3, final: () => !!S.final
 };
 const tienePieza = p => p.t ? S.nivel >= p.t * 10 : !!S.sup[p.id];
 const rango = () => Math.min(9, Math.floor(Math.sqrt(S.xp / 140)));

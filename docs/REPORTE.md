@@ -1,4 +1,4 @@
-# Reporte de actualidad · 29 de diciembre de 2026 · versión 1.3.2
+# Reporte de actualidad · 29 de diciembre de 2026 · versión 1.4.0
 
 **Está:** el juego entero, en HTML, APK y AAB firmadas, y para PC. Página lista para publicar. Historia completa en español, inglés, portugués, francés e italiano. Ninguna traducción la ha revisado un hablante nativo.
 
@@ -15,5 +15,7 @@
 - Diversión y dificultad con personas. El piloto demuestra que se puede ganar, no que sea justo ni divertido.
 - Los textos en francés, portugués, italiano, ruso, japonés, chino e hindi por hablantes nativos.
 - Consumo de batería y fluidez en equipos modestos.
+
+**Retos y fantasma (1.4.0).** Catorce retos jugados por el piloto en cada prueba, con sus 42 vuelos superados. En Chromium se jugaron un reto con palabra y un nivel sin el piloto completo: guardan marca y fantasma, y el fantasma vuelve al repetir. Los puntos no se han balanceado con personas, y sin servidor cualquiera puede escribir un puntaje falso al compartir.
 
 **Luz (1.3.0).** Probada en Chromium sin tarjeta gráfica: Cine 25 cuadros por segundo, Ligera 33, Tinta plana 60. Con el sombreador perdido o sin WebGL el juego sigue en tinta plana. **Falta medir velocidad, calor y batería en celulares reales.**

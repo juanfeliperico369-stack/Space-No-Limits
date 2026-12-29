@@ -46,6 +46,8 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 | Relevo, auditoría y skill para otras IA | Completado |
 | Repositorio privado | Del autor: Settings → General → Change visibility. Ver `ARCHIVO-PRIVADO.md` |
 
+Pedido del 29‑dic, «sigue mejorando y desarrollando más el juego»: Completado (1.4.0), con reto del día, vuelo fantasma, marcas y decisiones que vuelven.
+
 ## Lo que sigue, en orden
 1. Jugar los primeros veinte niveles con cinco personas y anotar dónde se frenan.
 2. Probar la APK en un celular modesto y medir los cuadros por segundo.

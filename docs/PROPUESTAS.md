@@ -1,10 +1,10 @@
 # Propuestas
 Ideas propias, sin hacer. En orden de lo que más daría por lo que cuesta.
 
-1. **Vuelos fantasma.** Ver el mejor vuelo propio al lado, como una línea de lápiz. Da motivo para repetir.
+1. **Vuelos fantasma.** Hecho en la 1.4.0.
 2. **La libreta de Teo.** Después de la temporada 6, sus notas aparecen en los márgenes de los vuelos difíciles.
-3. **Compartir una semilla.** «Expedición 214» es igual para todos: sirve para retos sin servidor.
-4. **Diálogos que recuerdan.** Que las nueve decisiones de la historia cambien líneas posteriores. Hoy cambian la respuesta inmediata, los logros y el archivo.
+3. **Compartir una semilla.** Hecho en la 1.4.0 con el reto del día y el reto con palabra.
+4. **Diálogos que recuerdan.** Hecho en la 1.4.0: cada decisión vuelve una vez. Se puede ampliar a más líneas.
 5. **Modo aula.** Un nivel suelto, su dato y tres preguntas para la clase.
 6. **Dos en el mismo equipo.** Uno mueve, otro acciona. Pensado para padres e hijos.
 7. **El cómic impreso.** `HISTORIA.md` y las escenas alcanzan para un libro de cien páginas. Se puede escribir con Like Book.

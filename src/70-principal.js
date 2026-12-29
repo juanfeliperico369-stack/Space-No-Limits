@@ -3,11 +3,13 @@ const ACC = {
   portada: () => ir('portada'), nombre: () => ir('nombre'), hub: () => { Juego.quita(); cierraD(); if (window.speechSynthesis) try { speechSynthesis.cancel(); } catch (e) { } ir('hub'); }, ajustes: () => ir('ajustes'), mapa: () => ir('mapa'), taller: () => ir('taller'), ceiba: () => ir('ceiba'), exped: () => ir('exped'), archivo: () => ir('archivo'), coleccion: () => ir('coleccion'), tienda: () => ir('tienda'),
   colonias: () => ir('colonia', S.colU || 'tierra'), colonia: m => ir('colonia', m),
   empieza() { S.director = ($('#nom').value || '').trim().slice(0, 18) || X('Comandante', 'Commander', 'Comandante', 'Commandant', 'Comandante'); guarda(); ir('nivel', 0); },
+  retos: c => ir('retos', c), conCod() { const c = codigoR($('#cod').value); if (c) ir('retos', c); }, vuelaR() { VUELO = reto(RETO.reto); empiezaVuelo(); },
+  comparte() { const k = RETO.reto, t = 'Space No Limits · ' + tituloR(k) + ' ' + k + ' · ' + num2(S.retos[k] || 0) + ' ' + T('puntos') + (ENLACES.jugar ? '\n' + ENLACES.jugar : ''); dialogo('<h2>' + T('comparte') + '</h2><textarea readonly id="part" aria-label="' + T('comparte') + '">' + esc(t) + '</textarea>' + B('copia', T('copiar'), 'gr', 'data-foco') + B('cierra', T('cerrar'), 'cl')); },
   nivel: n => ir('nivel', +n), linea: () => pasaLinea(), volar: () => empiezaVuelo(),
   pausa() { if (!Juego.f || Juego.f.fin) return; Juego.pausa = true; Son.empuje(0); dialogo('<h2>' + T('pausa') + '</h2><p class="gr2">' + T(Juego.f.guia) + '</p><div class="col">' + B('sigue', T('sigue'), 'gr', 'data-foco') + B('otraD', T('otra'), 'cl') + B('ayuD', T('ayuda') + ': ' + T('ay_' + S.aj.ayuda), 'cl') + B('hub', T('salir'), 'cl') + '</div>'); },
   sigue() { cierraD(); Juego.pausa = false; }, cierra: () => cierraD(),
   ayuD() { S.aj.ayuda = { no: 'timon', timon: 'total', total: 'no' }[S.aj.ayuda]; guarda(); ACC.pausa(); },
-  otraD() { cierraD(); Juego.quita(); faseSiguiente(); }, otra() { VUELO.intento = (VUELO.intento || 0) + 1; faseSiguiente(); }, ayudame() { S.aj.ayuda = 'timon'; guarda(); ACC.otra(); },
+  otraD() { cierraD(); Juego.quita(); VUELO.intento = (VUELO.intento || 0) + 1; faseSiguiente(); }, otra() { VUELO.intento = (VUELO.intento || 0) + 1; faseSiguiente(); }, ayudame() { S.aj.ayuda = 'timon'; guarda(); ACC.otra(); },
   repite() { const v = VUELO; if (v.nivel != null) { VUELO = { nivel: v.nivel, fases: v.fases, g: v.g }; empiezaVuelo(); } },
   siguiente() { const v = VUELO, i = v.nivel, sig = () => i === 99 ? (S.final ? ir('hub') : ir('final')) : ir('nivel', i + 1); v.pr && v.pr.nuevo ? (v.pr.nuevo = false, anuncio(sig)) : sig(); },
   trasAnuncio() { cierraD(); const f = SIGUE; SIGUE = null; f && f(); },
@@ -37,7 +39,7 @@ const ACC = {
   importa() { dialogo('<h2>' + T('importa') + '</h2><textarea id="part" data-foco aria-label="' + T('importa') + '"></textarea>' + B('trae', T('listo'), 'gr') + B('cierra', T('cerrar'), 'cl')); },
   trae() { try { const o = JSON.parse($('#part').value); if (!o || o.v !== 1 || typeof o.nivel !== 'number') throw 0; const n = une(NUEVA(), limpia(o)); n.nivel = lim(n.nivel | 0, 0, 100); const cp = S.compra; S = n; S.compra = cp; S.todo = EDICION !== 'libre'; guarda(true); cierraD(); arranca(); } catch (e) { Son.toca('mal'); $('#part').classList.add('malo'); } },
   borra() { dialogo('<h2>' + T('borrar_s') + '</h2>' + B('borraS', T('borrar'), 'gr') + B('cierra', T('no'), 'cl', 'data-foco')); },
-  borraS() { const aj = S.aj, cp = S.compra; S = NUEVA(); S.aj = aj; S.compra = cp; guarda(true); cierraD(); arranca(); }
+  borraS() { const aj = S.aj, cp = S.compra; S = NUEVA(); S.aj = aj; S.compra = cp; Fan.olvida(); guarda(true); cierraD(); arranca(); }
 };
 let ESPERA = null;
 /** Una partida traída de afuera no puede meter etiquetas ni textos enormes. */
@@ -55,7 +57,7 @@ document.addEventListener('input', e => { const r = e.target.dataset.r; if (!r) 
 document.addEventListener('change', e => { const s = e.target.dataset.s; if (!s) return; S.aj[s] = e.target.value; if (s === 'luz') { S.aj.luzT = ''; calidad = 1; } if (s === 'idioma') { LEN = e.target.value; aplicaAjustes(); ir('ajustes'); } guarda(); });
 document.addEventListener('keydown', e => {
   if (ESPERA) { e.preventDefault(); if (e.code !== 'Escape') { S.aj.teclas[ESPERA] = e.code; guarda(); } ESPERA = null; return ir('ajustes'); }
-  const esc_ = /TEXTAREA|INPUT|SELECT/.test(e.target.tagName); if (esc_) { if (e.key === 'Enter' && e.target.id === 'nom') ACC.empieza(); return; }
+  const esc_ = /TEXTAREA|INPUT|SELECT/.test(e.target.tagName); if (esc_) { if (e.key === 'Enter' && (e.target.id === 'nom' || e.target.id === 'cod')) { e.preventDefault(); e.target.id === 'nom' ? ACC.empieza() : ACC.conCod(); } return; }
   Son.abre(); const vu = pantalla === 'vuelo' && !$('#dlg').open; if (vu) { if (/^(Arrow|Space|Key|Shift|Enter)/.test(e.code)) { if (e.code !== 'KeyP') e.preventDefault(); } if (!e.repeat) Tecla[e.code] = true; if (e.code === 'Escape' || e.code === 'KeyP') { e.preventDefault(); ACC.pausa(); } return; }
   const f = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[e.code]; if (f) { if (mueveFoco(...f)) e.preventDefault(); } else if (e.code === 'Escape') { if ($('#dlg').open) { e.preventDefault(); if (Juego.f) ACC.sigue(); else if (SIGUE) ACC.trasAnuncio(); else cierraD(); } else if (pantalla !== 'portada' && pantalla !== 'hub' && pantalla !== 'nombre' && !$('#deci .b')) ACC.hub(); }
 });
