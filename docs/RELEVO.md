@@ -1,5 +1,7 @@
 # Relevo · prompt maestro para la IA que siga
 
+> **Cierre del 29‑dic:** si eres la IA central, empieza por `docs/ENTREGA-IA-CENTRAL.md`.
+
 Copia esto en otra IA con acceso al repositorio:
 
 > Trabajas en **Space No Limits**, el videojuego de One Zero (Infinite Tree), en el repositorio `Space-No-Limits`. Ya está completo y se puede jugar: tu trabajo es mejorarlo, no empezarlo de nuevo.

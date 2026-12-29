@@ -9,3 +9,4 @@
 - **2026‑12‑29 · 1.4.0.** Reto del día y reto con palabra, iguales para todos y sin servidor; puntos y marcas; vuelo fantasma a lápiz; las nueve decisiones de la historia vuelven más adelante; dos logros.
 - **2026‑12‑29 · 1.5.0.** Expansión «Los que se quedaron»: diez noches de tierra y mar en cinco idiomas, la fase del mar con cuatro maneras, tres personajes, la escena del muelle, una decisión que vuelve y un logro.
 - **2026‑12‑29 · 1.6.0.** La libreta de Teo (dieciséis consejos en cinco idiomas), jugar de a dos con cambio de papeles, domingos de mar en el reto del día y un logro.
+- **2026‑12‑29 · Cierre.** El autor pidió parar y estabilizar. Entrega para la IA central en `docs/ENTREGA-IA-CENTRAL.md`.
