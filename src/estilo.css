@@ -91,7 +91,7 @@ button.vn{cursor:pointer;transition:transform .15s}button.vn:hover{transform:sca
 @media(min-width:900px){.map2{grid-template-columns:3fr 2fr;grid-template-rows:auto 1fr}.map2 .chips{grid-column:1/-1;grid-row:1;padding:0}#mapa{height:100%;min-height:460px}}
 /* colonia */
 .colo{display:grid;gap:16px;align-items:start}.suelo{display:grid;grid-template-columns:repeat(6,1fr);gap:3px;padding:8px;background:var(--s2);border:4px solid var(--t);border-radius:14px 6px 16px 8px;aspect-ratio:1;width:min(100%,66vh);margin:0 auto}
-.lote{border:2px dashed var(--t);border-color:color-mix(in srgb,var(--t) 45%,transparent);border-radius:6px;background:var(--s);padding:0;cursor:pointer;aspect-ratio:1;min-width:0}.lote svg{display:block;width:100%}.lote.sel{outline:4px solid var(--a);outline-offset:-2px;background:var(--c)}
+.lote{border:2px dashed var(--t);border-color:color-mix(in srgb,var(--t) 45%,transparent);border-radius:6px;background:var(--s);padding:0;cursor:pointer;aspect-ratio:1;min-width:0}.lote svg{display:block;width:100%}#col{display:none}.suelo{position:relative}.conluz #col{display:block;position:absolute;inset:0;width:100%;height:100%}.conluz .lote{position:relative;background:none;border-color:color-mix(in srgb,var(--p) 40%,transparent)}.conluz .lote svg{opacity:0}.lote.sel{outline:4px solid var(--a);outline-offset:-2px;background:var(--c)}
 @media(min-width:900px){.colo{grid-template-columns:1fr 1fr}}
 #pan{display:flex;flex-direction:column;gap:12px}
 .meds{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px}.med{display:grid;grid-template-columns:1fr auto;font-size:.95rem}.med b{font:900 1.1rem/1.4 var(--fd)}.med i{grid-column:1/-1;height:12px;border:2px solid var(--p);background:linear-gradient(90deg,var(--b) var(--v),transparent var(--v))}.med.mal i{background:repeating-linear-gradient(120deg,var(--a) 0 6px,var(--t) 6px 10px)}.med.mal b::after{content:" !"}
@@ -135,3 +135,5 @@ dialog{border:0;padding:0;background:none;max-width:min(92vw,520px);max-height:9
 .quieto *{animation:none!important;transition:none!important}
 @media(max-width:480px){.caja{gap:9px;padding:4px 8px;font-size:1rem}.ret{width:76px}.cab .caja{order:3;width:100%;justify-content:space-between}.barra .caja{order:3;width:100%;justify-content:space-around}}
 @media(max-height:480px){.tb{width:78px;height:78px}.tbb{width:66px;height:66px}.g1 .vi{min-height:250px}}
+
+.conluz .lote.sel{background:color-mix(in srgb,var(--c) 45%,transparent)}

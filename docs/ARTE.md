@@ -51,6 +51,8 @@ Todo nace de código y ruido: no hay texturas ni fotos. Como el juego es 2D con 
 | Desenfoque de movimiento | Solo hacia los bordes; el centro se lee |
 | Tonos ACES y etalonaje | Revelado final con los colores de cada temporada |
 
+**Colonias:** el mismo suelo iluminado, con su hora. **Cristales:** siempre con orla de papel, porque en algunos mundos el suelo tiene su mismo color.
+
 **Calidad:** Cine, Ligera y Tinta plana, en Ajustes. En automático el juego baja un escalón si el equipo no alcanza y lo recuerda. «Menos movimiento» quita el desenfoque y las partículas; «Alto contraste» suaviza la luz.
 
 ## Letras
