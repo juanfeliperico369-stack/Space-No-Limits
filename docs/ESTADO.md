@@ -1,0 +1,32 @@
+# Estado del proyecto · 29 de diciembre de 2026 · versión 1.3.2
+
+**En una frase:** el juego está completo y empaquetado; falta que lo jueguen personas en equipos reales.
+
+| Parte | Estado | Detalle |
+|---|---|---|
+| Juego | Completado | Cien niveles, diez mundos, seis fases de vuelo, contacto, colonias, la Ceiba, tres finales y «Para siempre» |
+| Arte y luz | Completado | Cómic con luz con volumen. Cuatro niveles de calidad, y baja solo si el equipo va lento |
+| Idiomas | En proceso | Menús en nueve; historia en español, inglés, portugués, francés e italiano. Sin revisar por hablantes nativos |
+| Accesibilidad | En proceso | Todo lo planeado está puesto. Falta probar lector de pantalla y mando reales |
+| Android | En proceso | APK y AAB firmadas y verificadas. Sin probar en un celular |
+| Windows, Mac y Linux | En proceso | Linux se abrió en la 1.0. Windows y Mac se arman, sin abrir |
+| iPhone y iPad | No completado | Se juega desde la web. La app necesita un Mac y cuenta de Apple |
+| Página oficial | En proceso | Lista. Se publica al unir el PR a `main`, si Pages está activo |
+| Anuncios y compras | No completado | Pantallas y conexión listas. Faltan las cuentas del autor |
+| Documentos y relevo | Completado | Índice en el `README.md` |
+
+## Lo que se comprobó en la 1.3.2
+- La prueba corta, en verde.
+- Treinta y cinco vistas en los diez mundos, en Chromium y con la luz en Cine: sin errores.
+- Los botones de vuelo de cinco fases en los nueve idiomas: ninguna palabra partida.
+
+## Lo que no se sabe
+- Si va fluido, calienta o gasta mucha batería en un celular.
+- Si es divertido y justo: solo lo ha jugado el piloto automático.
+
+## Lo que sigue
+1. **Del autor:** jugar la APK diez minutos.
+2. **Del autor:** dar el sí para unir el PR.
+3. Cinco personas juegan los primeros veinte niveles; se corrige donde se frenen.
+4. **Del autor:** abrir las cuentas de tienda y anuncios. Después se conectan compras y anuncios.
+5. Revisión de los idiomas con hablantes nativos, y la historia en ruso, japonés, chino e hindi.

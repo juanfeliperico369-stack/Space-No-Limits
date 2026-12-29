@@ -1,5 +1,5 @@
 {
-  "name": "space-no-limits", "version": "1.3.1", "private": true, "type": "module",
+  "name": "space-no-limits", "version": "1.3.2", "private": true, "type": "module",
   "description": "Space No Limits: cien vuelos, diez mundos y una pregunta. Un solo HTML sin internet.",
   "scripts": { "construir": "node tools/construir.mjs", "prueba": "node pruebas/rapida.mjs", "prueba:larga": "node pruebas/rapida.mjs --larga", "todo": "node tools/todo.mjs" },
   "license": "SEE LICENSE IN LICENSE"

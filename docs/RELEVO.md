@@ -20,8 +20,8 @@ Copia esto en otra IA con acceso al repositorio:
 >
 > Empieza por el primer punto abierto de «Lo que sigue» en `PLAN-VIVO.md`.
 
-## Estado · 1.3.1
-Qué está y qué no se ha probado: `REPORTE.md`.
+## Estado · 1.3.2
+Resumen de una página: `ESTADO.md`. Qué está y qué no se ha probado: `REPORTE.md`.
 
 ## Mapa rápido
 | Quiero… | Voy a… |

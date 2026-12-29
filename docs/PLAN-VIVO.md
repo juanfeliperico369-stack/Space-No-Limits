@@ -40,6 +40,7 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 | Steam, Epic, Microsoft, Amazon, GOG | Del autor: abrir cuentas. La edición completa está lista |
 | Recursos de renderizado (28‑dic): relieve, PBR, sombras, atmósfera, nubes, agua, día y noche, ACES | Completado; falta medirlo en celulares reales |
 | Luz en las colonias y cristales visibles en Titán (29‑dic) | Completado (1.3.1) |
+| Estado del proyecto y entrega de todo (29‑dic) | Completado (1.3.2): `ESTADO.md` |
 | Español principal y muy buenos idiomas | En proceso: menús en nueve; historia en español, inglés, portugués, francés e italiano |
 | Todos los documentos | Completado: índice en el `README.md` |
 | Relevo, auditoría y skill para otras IA | Completado |

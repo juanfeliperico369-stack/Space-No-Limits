@@ -1,4 +1,4 @@
-# Reporte de actualidad · 29 de diciembre de 2026 · versión 1.3.1
+# Reporte de actualidad · 29 de diciembre de 2026 · versión 1.3.2
 
 **Está:** el juego entero, en HTML, APK y AAB firmadas, y para PC. Página lista para publicar. Historia completa en español, inglés, portugués, francés e italiano. Ninguna traducción la ha revisado un hablante nativo.
 
