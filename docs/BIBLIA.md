@@ -1,4 +1,4 @@
-# Biblia de Space No Limits · 1.0
+# Biblia de Space No Limits · 1.5
 
 **En una frase:** desde una isla del Caribe, una agencia pequeña y terca lleva gente a diez mundos, y descubre que alguien hizo ese viaje antes.
 **El tema:** sin límites hasta entender que los mejores límites son los que uno escoge.
@@ -15,6 +15,7 @@ Un nivel son unas líneas de diálogo, una a dos fases de juego, una recompensa,
 | Superficie | Recoger muestras con el aire contado | Ruta, eco y salto |
 | Acople | Entrar despacio al puerto | La inercia: lo que se empuja, sigue |
 | Campo | Esquivar, disparar, cargar el pulso | Dos encuentros grandes |
+| Mar | Recoger lo que flota y remolcarlo a la isla | La inercia del bote; las olas, de frente |
 | Contacto | Descifrar nudos | Lógica: cuentas, giros, sumas y palabras |
 | Colonia | Construir en 36 lotes | Lo que queda al lado importa |
 
@@ -37,6 +38,9 @@ Un nivel son unas líneas de diálogo, una a dos fases de juego, una recompensa,
 | **Lía**, once años en 2041 | Contestar la señal | Decidir por sí misma; comanda desde la temporada 7 |
 | **Tilde**, inteligencia de a bordo | Ser útil | Decir qué sabe y qué no |
 | **Aurelio Brandt**, Consorcio Meridiano | Ganar la carrera | Perdonarse |
+| **Cira Valdelamar**, mamá de Inés, pescadora | Que vuelvan todos | Dejar que la cuiden |
+| **Nilo**, de niño a farero (16 años en 2047) | Merecer el faro | Saber que quedarse también es un viaje |
+| **Cirita**, su hija | Ver llegar la nave | — |
 | **Los Lentos**, en el mar de Europa | Que no los apuren | — |
 | **Las Hilanderas** | Que alguien responda distinto | Se callaron cuando todas estuvieron de acuerdo |
 
@@ -69,7 +73,8 @@ Tinta gruesa, medias tintas y tres colores por temporada. Las reglas están en `
 | `37-dilemas.js` | Veinte dilemas más; el francés y el italiano van en `38` y `39` |
 | `33-recuerdos.js`, `34-idiomas.js` | Recuerdos y textos de menú |
 | `35-siempre.js` | Sistemas procedurales, dilemas, sucesos y nombres |
-| `40-vuelo.js` | Las seis fases, su piloto automático y los nudos |
+| `44-mar.js`, `45-isla.js` | La fase del mar y las diez noches de «Los que se quedaron» |
+| `40-vuelo.js` | Las seis fases de vuelo, su piloto automático y los nudos |
 | `60-pantallas.js` | Pantallas |
 | `70-principal.js` | Acciones, entradas y bucle |
 
@@ -83,3 +88,11 @@ Tinta gruesa, medias tintas y tres colores por temporada. Las reglas están en `
 - **Premio:** una vez al día. No hay racha que se pierda: se cuentan días jugados, no días seguidos, y los anteriores se pueden jugar.
 - **Fantasma:** el mejor vuelo propio, a lápiz. Se guarda aparte de la partida. Se apaga en Ajustes.
 - **Ecos:** cada decisión de la historia vuelve una vez, en otro nivel, en boca de alguien.
+
+## Los que se quedaron (1.5.0)
+- **Qué es:** diez noches en Cayo Ceiba, de 2041 a 2086, con Cira, Nilo y las voces que llegan por la radio. Cada noche se abre al terminar su temporada; en la web, todas están abiertas.
+- **Cómo se juega:** un bote con inercia. Lo que flota se amarra y va detrás; más carga, menos velocidad. En la isla se descarga y se llena el tanque.
+- **Las cuatro maneras del mar:** recoger; faro (de noche, el haz muestra lo que hay); olas (de frente o de popa, nunca de lado; el ancla endereza el bote y lo frena); y remolque (una sola cosa, pesada y lejos).
+- **La decisión:** qué hacer con La Terca, el bote de Cira. Vuelve en la última noche.
+- **Guardado:** `S.isla = { est: {noche: estrellas}, dec: 0|1|2 }`. No cuenta para los cien niveles, ni para el rango de estrellas, ni para los anuncios.
+- **El tema:** cuidar la luz de otro también es ir lejos.

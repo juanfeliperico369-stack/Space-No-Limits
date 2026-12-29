@@ -1095,6 +1095,137 @@ Lía neither opened nor closed it: she tied a knot. The Thread works, but every 
 
 Cayo Ceiba, two years later. Inés came back. She says the coffee is still awful, and drinks three. There’s a girl on the pier wearing headphones who can’t hear anything strange, yet. Lía adjusts the antenna for her and sits down to wait too.
 
+---
+
+## Those who stayed
+
+*While they travelled, someone on Cayo Ceiba lit the lighthouse, mended nets and answered the radio.*
+
+### 2041. What falls from the sky
+
+**Cira:** My daughter goes up. What she drops, I pick up. It’s always been like that.
+
+**Nilo:** Doña Cira, that thing was on fire. Won’t it be hot?
+
+**Cira:** That’s what the sea is for.
+
+**Nilo:** Every stage, in one piece. I found a loose screw in one. I’m not telling Teo.
+
+> The Space Shuttle’s side boosters fell into the Atlantic on parachutes. Two ships towed them ashore to be used again.
+
+### 2043. Two weeks of dark
+
+**Nilo:** Night has fallen on the Moon. Theirs lasts fourteen days. What if they get scared?
+
+**Cira:** Then light the lighthouse, child. It won’t reach them. But they know it’s on.
+
+**Nilo:** And we can bring in the missing boats while we’re at it.
+
+**Cira:** All the boats came back. The last one said he followed the light. That’s what it’s for.
+
+> In 1823 the Cordouan lighthouse in France first used the Fresnel lens. With it, a flame could be seen from about thirty kilometres away.
+
+### 2047. August wind
+
+**Teo:** (radio) Cira, the satellite sees a big storm. It gets there in nine hours.
+
+**Cira:** Nine hours. My husband didn’t get nine minutes.
+
+**Nilo:** There are boats out there.
+
+**Cira:** You take waves head-on. Never on the side. Let’s go.
+
+**Cira:** We’re all here. We counted twice. All of us.
+
+> TIROS‑1, the first successful weather satellite, launched in 1960. It lasted 78 days and sent back thousands of pictures of clouds.
+
+### 2051. Dust from another desert
+
+**Nilo:** The sky woke up brick-coloured. The panels are barely charging.
+
+**Cira:** It’s from the Sahara. It visits every year. This year it brought a suitcase.
+
+**Nilo:** I’ll get the filters before the water clogs up.
+
+**Nilo:** I cleaned everything. Lía wrote that they sweep on Ceres too. I felt less alone.
+
+> Wind carries Saharan dust all the way to the Caribbean. About 28 million tonnes land in the Amazon each year and help fertilise it.
+
+### 2055. Whale song
+
+**Nilo:** There’s a sound under the boat. It goes up, down, and starts again.
+
+**Cira:** Humpbacks. They come here to have their young. Turn off the engine, they’re talking.
+
+**Kenji:** (radio) Let me see that recording. There’s someone here who speaks slowly too.
+
+**Cira:** One of them looked at me. An eye this big. She didn’t ask me for anything.
+
+> Both Voyager probes carry a golden record with greetings in 55 languages and the song of humpback whales.
+
+### 2059. Lanterns for Teo
+
+**Lía:** (radio) Doña Cira, Teo didn’t come back from the canyon.
+
+**Cira:** I know, dear. Now there’s no one to fix the coffee maker.
+
+**Nilo:** Every boat carried a lantern. The current took a few. I’m going to get them.
+
+**Nilo:** We left them lit on the dock all night. Nobody put them out. They went out on their own.
+
+> On December 7, the night of the little candles, Colombia fills its streets, doors and windows with candles and lanterns.
+
+### 2064. Garden under water
+
+**Nilo:** The reef is white. I’m thirty-three and I’ve never seen it like this.
+
+**Cira:** When a garden burns, you plant.
+
+**Nilo:** Then let’s get the pieces that are still alive.
+
+**Nilo:** We planted three hundred. They grow a finger’s width a year. I learned from the Slow Ones: no hurry.
+
+> Coral reefs cover less than 1% of the sea floor and are home to about a quarter of all marine species.
+
+### 2071. No delay
+
+**Cira:** They say the Ceiba crosses today and my daughter’s voice will arrive right away. I don’t trust anything that arrives right away.
+
+**Nilo:** The wind bent the antenna. We need the spare parts before they cross.
+
+**Cira:** I’m ninety-two. I’m driving.
+
+**Inés:** (radio) Mum? Can you hear me now? Now? Now?
+
+> The Arecibo radio telescope in Puerto Rico listened to the sky for 57 years. It collapsed in December 2020.
+
+### 2078. La Terca
+
+**Nilo:** Doña Cira left us in March, asleep, with the radio on. She’d anchored her boat, La Terca, “the stubborn one”, far out so nobody would touch the engine.
+
+**Inés:** (radio) Bring it home, Nilo. Slowly. She never liked being towed.
+
+**Nilo:** It’s at the dock now. It was heavier than it looked.
+
+> Loggerhead turtles return to lay their eggs near the beach where they hatched. They steer by the Earth’s magnetic field.
+
+*A choice: What do we do with La Terca?*
+
+- **Let her keep sailing.** Nilo changed the engine and left the chair. Nobody else sits in that chair. (2086: «La Terca is out in front. With the chair empty.»)
+- **Put her on the dock, for the children.** They painted eleven names on her the first day. None of them is right. (2086: «The children lit a lantern on La Terca. You can see it from far away.»)
+
+### 2086. Light on the dock
+
+**Inés:** (radio) Cayo Ceiba, I’m on my way back. I’m bringing almost nothing.
+
+**Nilo:** We’ll light up the sea for you, Commander. Every boat out.
+
+**Cirita:** Dad, there she is. She looks like a star in a hurry.
+
+**Inés:** It smells of salt and bad coffee. I’m here.
+
+> The Apollo ships that came back from the Moon landed in the sea. A helicopter picked up each crew and took them to a ship that was waiting.
+
 ## Beyond Umbral
 
 **Something green.** On the shore of Lumeco c there’s a stain that breathes. Marisol says it’s the first new life in years. Obed points out that one boot could contaminate it.

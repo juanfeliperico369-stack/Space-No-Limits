@@ -9,5 +9,7 @@ Ideas propias, sin hacer. En orden de lo que más daría por lo que cuesta.
 6. **Dos en el mismo equipo.** Uno mueve, otro acciona. Pensado para padres e hijos.
 7. **El cómic impreso.** `HISTORIA.md` y las escenas alcanzan para un libro de cien páginas. Se puede escribir con Like Book.
 8. **Industry Art** puede tener el encargo de diseñar los afiches de la agencia: un guiño entre juegos.
-9. **Expansión «Los que se quedaron»:** la historia de la isla mientras los demás viajan. Diez niveles de tierra y mar.
+9. **Expansión «Los que se quedaron».** Hecho en la 1.5.0.
 10. **Voces grabadas** solo para Tilde y Lía, con personas pagadas.
+
+**Nueva:** el mar como reto del día, para que el reto alterne cielo y agua.

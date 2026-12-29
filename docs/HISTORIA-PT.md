@@ -1095,6 +1095,137 @@ Lía não abriu nem fechou: deu um nó. O Fio funciona, mas cada mensagem espera
 
 Cayo Ceiba, dois anos depois. Inés voltou. Diz que o café continua horrível e toma três. No cais há uma menina com fones de ouvido que não ouve nada estranho, ainda. Lía ajusta a antena para ela e se senta para esperar junto.
 
+---
+
+## Os que ficaram
+
+*Enquanto eles viajavam, em Cayo Ceiba alguém acendia o farol, remendava redes e respondia o rádio.*
+
+### 2041. O que cai do céu
+
+**Cira:** Minha filha sobe. O que ela deixa cair, eu recolho. Sempre foi assim.
+
+**Nilo:** Dona Cira, aquilo vinha pegando fogo. Não vai estar quente?
+
+**Cira:** O mar é para isso.
+
+**Nilo:** Todos os estágios, inteiros. Num deles achei um parafuso solto. Não vou contar para o seu Teo.
+
+> Os foguetes laterais dos ônibus espaciais caíam no Atlântico de paraquedas. Dois navios os rebocavam até a terra para serem usados de novo.
+
+### 2043. Duas semanas no escuro
+
+**Nilo:** Na Lua já anoiteceu. A noite deles dura catorze dias. E se ficarem com medo?
+
+**Cira:** Então acenda o farol, meu filho. Não ilumina eles. Mas eles sabem que está aceso.
+
+**Nilo:** E aproveitamos para trazer os barcos que faltam.
+
+**Cira:** Voltaram todos os barcos. O último disse que veio olhando a luz. É para isso que serve.
+
+> Em 1823, o farol de Cordouan, na França, estreou a lente de Fresnel. Com ela, uma chama era vista a uns trinta quilômetros.
+
+### 2047. Vento de agosto
+
+**Teo:** (rádio) Cira, o satélite está vendo uma tempestade grande. Chega em nove horas.
+
+**Cira:** Nove horas. Meu marido não teve nem nove minutos de aviso.
+
+**Nilo:** Tem barcos lá fora.
+
+**Cira:** Onda se recebe de frente. De lado, nunca. Vamos.
+
+**Cira:** Estamos todos. Contamos duas vezes. Todos.
+
+> O TIROS‑1, primeiro satélite meteorológico que funcionou bem, foi lançado em 1960. Durou 78 dias e mandou milhares de fotos das nuvens.
+
+### 2051. Poeira de outro deserto
+
+**Nilo:** O céu amanheceu cor de tijolo. Os painéis quase não carregam.
+
+**Cira:** Vem do Saara. Vem todo ano. Este ano trouxe a mala.
+
+**Nilo:** Vou buscar os filtros antes que a água entupa.
+
+**Nilo:** Limpei tudo. A Lía escreveu que em Ceres também varrem. Me senti acompanhado.
+
+> O vento leva poeira do Saara até o Caribe. Uns 28 milhões de toneladas caem por ano na Amazônia e ajudam a adubá-la.
+
+### 2055. Canto de baleia
+
+**Nilo:** Dá para ouvir algo embaixo do barco. Sobe, desce e começa de novo.
+
+**Cira:** São as jubartes. Vêm ter os filhotes. Desligue o motor, que elas estão conversando.
+
+**Kenji:** (rádio) Me deixem ver essa gravação. Aqui também tem alguém que fala devagar.
+
+**Cira:** Uma olhou para mim. Um olho deste tamanho. Não me pediu nada.
+
+> As duas sondas Voyager levam um disco de ouro com saudações em 55 línguas e o canto de baleias-jubarte.
+
+### 2059. Lanternas para Teo
+
+**Lía:** (rádio) Dona Cira, o Teo não voltou do cânion.
+
+**Cira:** Já sei, minha filha. Ficamos sem quem conserte a cafeteira.
+
+**Nilo:** Cada barco levou uma lanterna. A correnteza soltou algumas. Vou buscá-las.
+
+**Nilo:** Deixamos todas acesas no cais a noite inteira. Ninguém apagou. Elas se apagaram sozinhas.
+
+> Em 7 de dezembro, na noite das velinhas, a Colômbia enche de velas e lanternas as ruas, as portas e as janelas.
+
+### 2064. Jardim debaixo d’água
+
+**Nilo:** O recife está branco. Tenho trinta e três anos e nunca vi assim.
+
+**Cira:** Quando um jardim queima, a gente planta.
+
+**Nilo:** Então vamos buscar os pedaços que ainda estão vivos.
+
+**Nilo:** Plantamos trezentos. Crescem um dedo por ano. Aprendi com os Lentos: não tem pressa.
+
+> Os recifes de coral ocupam menos de 1% do fundo do mar e são a casa de cerca de um quarto das espécies marinhas.
+
+### 2071. Sem demora
+
+**Cira:** Dizem que a Ceiba atravessa hoje e que a voz da minha filha vai chegar na hora. Eu não confio em nada que chega na hora.
+
+**Nilo:** O vento entortou a antena. Temos que trazer as peças antes que eles atravessem.
+
+**Cira:** Tenho noventa e dois anos. Quem dirige sou eu.
+
+**Inés:** (rádio) Mãe? Já está me ouvindo? Já? Já?
+
+> O radiotelescópio de Arecibo, em Porto Rico, escutou o céu durante 57 anos. Desabou em dezembro de 2020.
+
+### 2078. La Terca
+
+**Nilo:** A dona Cira se foi em março, dormindo, com o rádio ligado. Deixou o barco dela, La Terca, «a teimosa», ancorado lá fora, para ninguém mexer no motor.
+
+**Inés:** (rádio) Traga para casa, Nilo. Devagar. Ela não gostava de ser rebocada.
+
+**Nilo:** Já está no cais. Pesava mais do que parecia.
+
+> As tartarugas-cabeçudas voltam para pôr os ovos perto da praia onde nasceram. Elas se guiam pelo campo magnético da Terra.
+
+*Uma decisão: O que fazemos com La Terca?*
+
+- **Que continue navegando.** Nilo trocou o motor e deixou a cadeira. Ninguém mais se senta naquela cadeira. (2086: «A Terca vai na frente. Com a cadeira vazia.»)
+- **Subir para o cais, para as crianças.** Pintaram onze nomes nela no primeiro dia. Nenhum é o certo. (2086: «As crianças acenderam uma lanterna na Terca. Dá para ver de longe.»)
+
+### 2086. Luz no cais
+
+**Inés:** (rádio) Cayo Ceiba, estou voltando. Não levo quase nada.
+
+**Nilo:** Vamos iluminar o mar para a senhora, comandante. Todos os barcos para fora.
+
+**Cirita:** Pai, lá vem ela. Parece uma estrela com pressa.
+
+**Inés:** Cheira a sal e a café ruim. Cheguei.
+
+> As naves Apollo que voltaram da Lua caíram no mar. Um helicóptero recolhia cada tripulação e a levava até um navio que estava esperando.
+
 ## Além de Umbral
 
 **Algo verde.** Na margem de Lumeco c há uma mancha que respira. Marisol diz que é a primeira vida nova em anos. Obed lembra que basta uma bota para contaminá-la.

@@ -1095,6 +1095,137 @@ Lía n’a ni ouvert ni fermé : elle a fait un nœud. Le Fil fonctionne, mais c
 
 Cayo Ceiba, deux ans plus tard. Inés est revenue. Elle dit que le café est toujours infect et en boit trois. Sur le quai, une petite fille avec un casque audio n’entend rien d’étrange, pour l’instant. Lía lui règle l’antenne et s’assoit pour attendre avec elle.
 
+---
+
+## Ceux qui sont restés
+
+*Pendant qu’ils voyageaient, à Cayo Ceiba, quelqu’un allumait le phare, reprisait les filets et répondait à la radio.*
+
+### 2041. Ce qui tombe du ciel
+
+**Cira:** Ma fille monte. Ce qu’elle laisse tomber, je le ramasse. Ça a toujours été comme ça.
+
+**Nilo:** Doña Cira, ça brûlait en tombant. Ce n’est pas chaud ?
+
+**Cira:** La mer est là pour ça.
+
+**Nilo:** Tous les étages, entiers. Dans l’un d’eux, j’ai trouvé une vis desserrée. Je ne le dirai pas à Teo.
+
+> Les propulseurs latéraux des navettes spatiales tombaient dans l’Atlantique en parachute. Deux navires les remorquaient à terre pour les réutiliser.
+
+### 2043. Deux semaines dans le noir
+
+**Nilo:** Il fait nuit sur la Lune. Là-haut, ça dure quatorze jours. Et s’ils ont peur ?
+
+**Cira:** Alors allume le phare, mon petit. Il ne les éclaire pas. Mais ils savent qu’il est allumé.
+
+**Nilo:** Et on en profite pour ramener les bateaux qui manquent.
+
+**Cira:** Tous les bateaux sont rentrés. Le dernier a dit qu’il avait suivi la lumière. Elle sert à ça.
+
+> En 1823, le phare de Cordouan, en France, a inauguré la lentille de Fresnel. Grâce à elle, une flamme se voyait à une trentaine de kilomètres.
+
+### 2047. Vent d’août
+
+**Teo:** (radio) Cira, le satellite voit une grosse tempête. Elle arrive dans neuf heures.
+
+**Cira:** Neuf heures. Mon mari n’a pas eu neuf minutes.
+
+**Nilo:** Il y a des bateaux dehors.
+
+**Cira:** Les vagues, on les prend de face. Jamais de côté. Allons-y.
+
+**Cira:** On est tous là. On a compté deux fois. Tous.
+
+> TIROS‑1, le premier satellite météo vraiment réussi, a été lancé en 1960. Il a tenu 78 jours et envoyé des milliers de photos de nuages.
+
+### 2051. La poussière d’un autre désert
+
+**Nilo:** Le ciel s’est levé couleur brique. Les panneaux chargent à peine.
+
+**Cira:** Ça vient du Sahara. Ça vient chaque année. Cette fois, avec une valise.
+
+**Nilo:** Je vais chercher les filtres avant que l’eau se bouche.
+
+**Nilo:** J’ai tout nettoyé. Lía a écrit que sur Cérès aussi, on balaie. Je me suis senti moins seul.
+
+> Le vent porte la poussière du Sahara jusqu’aux Caraïbes. Environ 28 millions de tonnes tombent chaque année sur l’Amazonie et aident à la fertiliser.
+
+### 2055. Chant de baleine
+
+**Nilo:** On entend quelque chose sous le bateau. Ça monte, ça descend et ça recommence.
+
+**Cira:** Ce sont les baleines à bosse. Elles viennent mettre bas. Coupe le moteur, elles parlent.
+
+**Kenji:** (radio) Laissez-moi voir cet enregistrement. Ici aussi, quelqu’un parle lentement.
+
+**Cira:** L’une d’elles m’a regardée. Un œil grand comme ça. Elle ne m’a rien demandé.
+
+> Les deux sondes Voyager emportent un disque d’or avec des saluts en 55 langues et le chant de baleines à bosse.
+
+### 2059. Des lanternes pour Teo
+
+**Lía:** (radio) Doña Cira, Teo n’est pas revenu du canyon.
+
+**Cira:** Je sais, ma petite. On n’a plus personne pour réparer la cafetière.
+
+**Nilo:** Chaque bateau portait une lanterne. Le courant en a emporté quelques-unes. Je vais les chercher.
+
+**Nilo:** On les a laissées allumées sur le quai toute la nuit. Personne ne les a éteintes. Elles se sont éteintes seules.
+
+> Le 7 décembre, la nuit des petites bougies, la Colombie remplit de bougies et de lanternes ses rues, ses portes et ses fenêtres.
+
+### 2064. Un jardin sous l’eau
+
+**Nilo:** Le récif est blanc. J’ai trente-trois ans et je ne l’avais jamais vu comme ça.
+
+**Cira:** Quand un jardin brûle, on plante.
+
+**Nilo:** Alors allons chercher les morceaux encore vivants.
+
+**Nilo:** On en a planté trois cents. Ils poussent d’un doigt par an. Les Lents me l’ont appris : rien ne presse.
+
+> Les récifs coralliens couvrent moins de 1 % du fond des mers et abritent environ un quart des espèces marines.
+
+### 2071. Sans délai
+
+**Cira:** On dit que la Ceiba traverse aujourd’hui et que la voix de ma fille arrivera tout de suite. Je me méfie de ce qui arrive tout de suite.
+
+**Nilo:** Le vent a tordu l’antenne. Il faut rapporter les pièces avant qu’ils traversent.
+
+**Cira:** J’ai quatre-vingt-douze ans. C’est moi qui conduis.
+
+**Inés:** (radio) Maman ? Tu m’entends, là ? Et là ? Et là ?
+
+> Le radiotélescope d’Arecibo, à Porto Rico, a écouté le ciel pendant 57 ans. Il s’est effondré en décembre 2020.
+
+### 2078. La Terca
+
+**Nilo:** Doña Cira est partie en mars, dans son sommeil, la radio allumée. Elle avait ancré son bateau, La Terca, « la têtue », au large, pour que personne ne touche au moteur.
+
+**Inés:** (radio) Ramenez-le à la maison, Nilo. Doucement. Elle n’aimait pas qu’on la remorque.
+
+**Nilo:** Il est à quai. Il était plus lourd qu’il n’en avait l’air.
+
+> Les tortues caouannes reviennent pondre près de la plage où elles sont nées. Elles se guident au champ magnétique de la Terre.
+
+*Une décision: Que fait-on de La Terca ?*
+
+- **Qu’elle continue à naviguer.** Nilo a changé le moteur et laissé la chaise. Personne d’autre ne s’assied sur cette chaise. (2086: «La Terca ouvre la marche. Avec la chaise vide.»)
+- **La monter sur le quai, pour les enfants.** Ils lui ont peint onze noms le premier jour. Aucun n’est le bon. (2086: «Les enfants ont allumé une lanterne sur La Terca. On la voit de loin.»)
+
+### 2086. Une lumière sur le quai
+
+**Inés:** (radio) Cayo Ceiba, je suis sur le retour. Je ne rapporte presque rien.
+
+**Nilo:** On va vous éclairer la mer, commandante. Tous les bateaux dehors.
+
+**Cirita:** Papa, la voilà. On dirait une étoile pressée.
+
+**Inés:** Ça sent le sel et le mauvais café. Je suis arrivée.
+
+> Les vaisseaux Apollo revenus de la Lune se sont posés en mer. Un hélicoptère récupérait chaque équipage et l’emmenait vers un navire qui l’attendait.
+
 ## Au-delà d’Umbral
 
 **Quelque chose de vert.** Au bord de l’eau, sur Lumeco c, une tache respire. Pour Marisol, c’est la première vie nouvelle depuis des années. Obed rappelle qu’une seule botte suffit à la contaminer.

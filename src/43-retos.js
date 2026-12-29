@@ -3,7 +3,7 @@ const PASO_F = 4; // muestras por segundo
 const puntosF = f => Math.max(100, f.fin.est * 1000 + Math.max(0, Math.round(600 - f.t * 4)) + f.fin.minerales * 10 - f.golpes * 120);
 const Fan = {
   g: null, l: null, ox: 0,
-  clave: v => v.reto ? 'r:' + v.reto : v.nivel != null && !v.exp ? 'n' + v.nivel : '',
+  clave: v => v.reto ? 'r:' + v.reto : v.isla != null ? 'i' + v.isla : v.nivel != null && !v.exp ? 'n' + v.nivel : '',
   lee(k) { try { const o = JSON.parse(localStorage.getItem('sinlimites.f.' + k)); return o && Array.isArray(o.f) ? o : null; } catch (e) { return null; } },
   /** Prepara la fase: abre el cuaderno y trae la línea guardada, si hay. */
   pon(v, op) {
@@ -23,7 +23,7 @@ const Fan = {
 };
 /** Suma los puntos del vuelo y guarda la marca si es la mejor. Con el piloto completo no hay marca. */
 function marca(v) {
-  if (!v.pts || !v.pts.length) return null; const t = Math.max(0, v.pts.reduce((a, b) => a + b, 0) - (v.intento || 0) * 250), k = v.reto || 'n' + v.nivel, L = v.reto ? S.retos : S.marcas, antes = L[k] || 0, m = { t, antes, piloto: !!v.piloto, nueva: !v.piloto && t > antes };
+  if (!v.pts || !v.pts.length) return null; const t = Math.max(0, v.pts.reduce((a, b) => a + b, 0) - (v.intento || 0) * 250), k = v.reto || (v.isla != null ? 'i' + v.isla : 'n' + v.nivel), L = v.reto ? S.retos : S.marcas, antes = L[k] || 0, m = { t, antes, piloto: !!v.piloto, nueva: !v.piloto && t > antes };
   if (m.nueva) { L[k] = t; Fan.guarda(v); const q = Object.keys(L); if (v.reto && q.length > 300) delete L[q[0]]; } return m;
 }
 const hoyR = d => { const f = new Date(Date.now() - (d || 0) * 864e5), z = n => String(n).padStart(2, '0'); return f.getFullYear() + '-' + z(f.getMonth() + 1) + '-' + z(f.getDate()); };

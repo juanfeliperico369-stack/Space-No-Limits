@@ -48,6 +48,8 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 
 Pedido del 29‑dic, «sigue mejorando y desarrollando más el juego»: Completado (1.4.0), con reto del día, vuelo fantasma, marcas y decisiones que vuelven.
 
+Expansión «Los que se quedaron» (el autor dijo sí el 29‑dic): Completado (1.5.0), diez noches de tierra y mar en cinco idiomas, con su propia manera de jugar.
+
 ## Lo que sigue, en orden
 1. Jugar los primeros veinte niveles con cinco personas y anotar dónde se frenan.
 2. Probar la APK en un celular modesto y medir los cuadros por segundo.
