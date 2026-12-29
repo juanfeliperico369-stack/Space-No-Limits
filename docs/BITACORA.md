@@ -3,3 +3,4 @@
 - **2026‑12‑28.** La skill `space-no-limits-desarrollo` quedó repartida en los otros repositorios del autor, en sus ramas de trabajo.
 - **2026‑12‑28 · 1.1.0.** Historia, recuerdos, dilemas y nombres en portugués. Veinte dilemas nuevos en tres idiomas (32 en total). La prueba corta ahora compara que cada traducción tenga las mismas voces, gestos y decisiones.
 - **2026‑12‑28 · 1.2.0.** Historia, recuerdos, 32 dilemas y nombres en francés e italiano. El «?» de los nudos con falta ya se ve en todos los mundos.
+- **2026‑12‑29 · 1.3.0.** Luz con volumen en los diez mundos, planetas con relieve y atmósfera, nebulosas, ajuste de gráficos en nueve idiomas y respaldo plano.

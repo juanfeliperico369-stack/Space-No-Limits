@@ -52,7 +52,7 @@ window.SNL_compraLista = sku => { S.compra[String(sku).replace('_', ':')] = 1; g
 /* ---------- entradas ---------- */
 document.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; Son.abre(); if (!b.classList.contains('signo')) Son.toca('clic'); accion(b.dataset.a); });
 document.addEventListener('input', e => { const r = e.target.dataset.r; if (!r) return; S.aj[r] = +e.target.value; aplicaAjustes(); guarda(); });
-document.addEventListener('change', e => { const s = e.target.dataset.s; if (!s) return; S.aj[s] = e.target.value; if (s === 'idioma') { LEN = e.target.value; aplicaAjustes(); ir('ajustes'); } guarda(); });
+document.addEventListener('change', e => { const s = e.target.dataset.s; if (!s) return; S.aj[s] = e.target.value; if (s === 'luz') { S.aj.luzT = ''; calidad = 1; } if (s === 'idioma') { LEN = e.target.value; aplicaAjustes(); ir('ajustes'); } guarda(); });
 document.addEventListener('keydown', e => {
   if (ESPERA) { e.preventDefault(); if (e.code !== 'Escape') { S.aj.teclas[ESPERA] = e.code; guarda(); } ESPERA = null; return ir('ajustes'); }
   const esc_ = /TEXTAREA|INPUT|SELECT/.test(e.target.tagName); if (esc_) { if (e.key === 'Enter' && e.target.id === 'nom') ACC.empieza(); return; }
@@ -73,14 +73,14 @@ $('#dlg').addEventListener('cancel', e => { e.preventDefault(); if (Juego.f) ACC
 window.SNL_atras = () => { if ($('#dlg').open) { if (Juego.f) ACC.sigue(); else if (SIGUE) ACC.trasAnuncio(); else cierraD(); return true; } if (pantalla === 'vuelo') { ACC.pausa(); return true; } if (pantalla === 'portada' || pantalla === 'hub') return false; ACC.hub(); return true; };
 
 /* ---------- bucle ---------- */
-const cv = $('#juego'), gx = cv.getContext('2d', { alpha: false }); let calidad = 1, medio = 16, antesT = 0, sucia = 0, mandoA = 0, mandoEje = 0;
+const cv = $('#juego'), gx = cv.getContext('2d'); let calidad = 1, medio = 16, antesT = 0, sucia = 0, mandoA = 0, mandoEje = 0;
 function talla() { const d = Math.min(2, devicePixelRatio || 1) * calidad * (S.puesto.filtro === 'pixel' ? .28 : 1), w = Math.max(1, Math.round(innerWidth * d)), h = Math.max(1, Math.round(innerHeight * d)); if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; } }
 function mandoMenu(t) { const g = mandos().find(q => q && q.connected); if (!g) return; const p = i => g.buttons[i] && g.buttons[i].pressed, x = Math.abs(g.axes[0]) > .5 ? Math.sign(g.axes[0]) : (p(15) ? 1 : 0) - (p(14) ? 1 : 0), y = Math.abs(g.axes[1]) > .5 ? Math.sign(g.axes[1]) : (p(13) ? 1 : 0) - (p(12) ? 1 : 0); if ((x || y) && t > mandoEje) { mueveFoco(x, x ? 0 : y); mandoEje = t + 210; } if (!x && !y) mandoEje = 0; const a = p(0), b = p(1); if ((a || b) && !mandoA) { if (a) { const f = document.activeElement; f && f.click && f.click(); } else window.SNL_atras(); } mandoA = a || b; }
 let lento = 0;
 function cuadro(t) {
   requestAnimationFrame(cuadro); const ms = Math.min(100, t - antesT || 16); antesT = t; Son.late(); S.cuenta.tiempo += ms / 1000;
   if (pantalla === 'vuelo') {
-    medio += (ms - medio) * .05; if (++lento > 90) { lento = 0; if (medio > 23 && calidad > .55) calidad -= .15; else if (medio < 17.5 && calidad < 1) calidad = Math.min(1, calidad + .05); }
+    medio += (ms - medio) * .05; if ((lento += ms) > 1500) { lento = 0; /* un equipo muy justo baja de una vez */ if (medio > 23 && (calidad < .75 || medio > 42) && Luz.baja()) { calidad = .85; medio = 18; } else if (medio > 23 && calidad > .55) calidad -= .15; else if (medio < 17.5 && calidad < 1) calidad = Math.min(1, calidad + .05); }
     if ($('#dlg').open && Juego.pausa) mandoMenu(t); else { const g = mandos().find(q => q && q.connected); if (g && g.buttons[9] && g.buttons[9].pressed) ACC.pausa(); }
     talla(); Juego.paso(ms); if (Juego.f) { gx.setTransform(1, 0, 0, 1, 0, 0); Juego.pinta(gx, cv.width, cv.height); }
   } else { mandoMenu(t); if (pantalla === 'mapa') pintaMapa(t); else if (pantalla === 'ceiba') { if (t - sucia > (S.aj.quieto ? 1000 : 33)) { sucia = t; pintaCeiba(t); } } else if (pantalla === 'hub') { if (t - sucia > (S.aj.quieto ? 1000 : 33)) { sucia = t; const c = $('#orbe'); if (c) { const g = c.getContext('2d'); g.clearRect(0, 0, 520, 520); g.drawImage(Globo.pinta(MUNDOS[ORDEN[tempActual()]], S.aj.quieto ? 1 : t * .00008, 520), 0, 0); } } } else if (pantalla === 'colonia' && t - cicloT > 3200) { cicloT = t; if (!document.hidden && !$('#dlg').open) { ciclo(.12); if (!S.suceso && Math.random() < .035) { const m = Object.keys(S.col).filter(k => S.col[k].pob > 2); if (m.length) { S.suceso = { m: m[Math.floor(Math.random() * m.length)], k: Math.floor(Math.random() * SUCESOS.length) }; sucesoD(); } } guarda(); caja2(); const foc = document.activeElement && document.activeElement.dataset.a, sc = $('.obras'), sy = sc ? sc.scrollTop : 0; refCol(); const s2 = $('.obras'); if (s2) s2.scrollTop = sy; if (foc && !document.activeElement.dataset.a) { const b = $('[data-a="' + foc + '"]'); b && b.focus({ preventScroll: true }); } } } }

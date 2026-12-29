@@ -4,7 +4,7 @@
 html{font-size:calc(17px*var(--z));height:100%;background:var(--n)}
 body{height:100%;overflow:hidden;background:var(--n);color:var(--t);font:400 1rem/1.5 var(--ft);overscroll-behavior:none;-webkit-user-select:none;user-select:none}
 #juego{position:fixed;inset:0;width:100%;height:100%;display:none;touch-action:none;image-rendering:pixelated}
-body[data-p=vuelo] #juego{display:block}
+body[data-p=vuelo] #juego{display:block}#luz{position:fixed;inset:0;width:100%;height:100%;display:none;pointer-events:none}body[data-p=vuelo].luz #luz{display:block}[data-filtro=pixel] #luz{image-rendering:pixelated}
 #ui{position:fixed;inset:0;overflow:auto;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);-webkit-overflow-scrolling:touch}
 body[data-p=vuelo] #ui{overflow:hidden;touch-action:none}
 h1,h2,h3{font-family:var(--fd);font-weight:900;line-height:1.04;letter-spacing:.005em;text-wrap:balance}
@@ -130,7 +130,7 @@ dialog{border:0;padding:0;background:none;max-width:min(92vw,520px);max-height:9
 #aviso{position:fixed;left:50%;top:calc(66px + env(safe-area-inset-top));transform:translate(-50%,-30px);opacity:0;background:var(--t);color:var(--p);font:900 1.15rem/1.2 var(--fd);padding:10px 18px;border-radius:5px 14px 6px 12px;border:3px solid var(--p);transition:.2s;pointer-events:none;z-index:9;max-width:90vw;text-align:center}#aviso.si{transform:translate(-50%,0);opacity:1}
 .oc{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 /* estilos y accesibilidad */
-[data-filtro=noir] body{filter:grayscale(1) contrast(1.12)}[data-filtro=invertido] #juego,[data-filtro=invertido] #ui canvas,[data-filtro=invertido] .ret{filter:invert(1) hue-rotate(180deg)}
+[data-filtro=noir] body{filter:grayscale(1) contrast(1.12)}[data-filtro=invertido] #juego,[data-filtro=invertido] #luz,[data-filtro=invertido] #ui canvas,[data-filtro=invertido] .ret{filter:invert(1) hue-rotate(180deg)}
 .contraste{--n:#000!important;--p:#fff!important;--t:#000!important;--c:#ffe600!important;--b:#7fe9ff!important;--a:#ff7a5c!important}.contraste .b,.contraste .tj,.contraste .co{border-color:#fff;outline:2px solid #000}
 .quieto *{animation:none!important;transition:none!important}
 @media(max-width:480px){.caja{gap:9px;padding:4px 8px;font-size:1rem}.ret{width:76px}.cab .caja{order:3;width:100%;justify-content:space-between}.barra .caja{order:3;width:100%;justify-content:space-around}}

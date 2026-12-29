@@ -38,6 +38,7 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 | Windows, Mac y Linux | En proceso: Linux armado y abierto; Windows y Mac los arma GitHub, sin probar |
 | iPhone y iPad | No completado: Apple exige un Mac con Xcode y cuenta de desarrollador. En el iPhone se juega desde la web |
 | Steam, Epic, Microsoft, Amazon, GOG | Del autor: abrir cuentas. La edición completa está lista |
+| Recursos de renderizado (28‑dic): relieve, PBR, sombras, atmósfera, nubes, agua, día y noche, ACES | Completado; falta medirlo en celulares reales |
 | Español principal y muy buenos idiomas | En proceso: menús en nueve; historia en español, inglés, portugués, francés e italiano |
 | Todos los documentos | Completado: índice en el `README.md` |
 | Relevo, auditoría y skill para otras IA | Completado |
@@ -51,4 +52,4 @@ El plan no es una línea recta: se vuelve atrás cuando algo se puede hacer mejo
 5. Auditoría total por otra IA y correcciones.
 6. Página publicada, prueba cerrada en Google Play y, después, PC.
 
-Hecho en la 1.1.0: historia en portugués y veinte dilemas nuevos. En la 1.2.0: historia en francés e italiano.
+Hecho en la 1.3.0: luz y materiales (`docs/ARTE.md`). Hecho en la 1.1.0: historia en portugués y veinte dilemas nuevos. En la 1.2.0: historia en francés e italiano.

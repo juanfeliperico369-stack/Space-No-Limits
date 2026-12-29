@@ -20,7 +20,7 @@ Copia esto en otra IA con acceso al repositorio:
 >
 > Empieza por el primer punto abierto de «Lo que sigue» en `PLAN-VIVO.md`.
 
-## Estado · 1.2.0
+## Estado · 1.3.0
 Qué está y qué no se ha probado: `REPORTE.md`.
 
 ## Mapa rápido
@@ -44,3 +44,6 @@ El signo tras el nombre es el gesto: `+` alegre, `-` serio, `!` sorpresa, `~` tr
 - `--f` es el corte de cada viñeta; `--p` es el color papel. No los mezcles.
 - La política de seguridad usa la huella del código: siempre se arma con `tools/construir.mjs`, nunca a mano.
 - Desde Android 16 el botón Atrás llega por `OnBackInvokedDispatcher`. `MainActivity` cubre los dos caminos.
+
+## Luz (`src/12-luz.js`)
+El vuelo se dibuja en un lienzo aparte (`Luz.g`) y `Luz.cierra()` lo revela en `#luz`; el tablero queda encima, en `#juego`. Una fase nueva llama a `Luz.fondo({...})` si `Luz.on`, o a su dibujo plano si no: **siempre deben existir los dos**. Las llamas y explosiones se anuncian con `Luz.foco`. El aire de cada mundo está en `AIRE`. Para ver errores de los sombreadores, `window.__ver = 1` antes de cargar.

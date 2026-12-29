@@ -23,7 +23,7 @@ const NUEVA = () => ({
   col: {}, rutas: [], rec: {}, logros: {}, cosm: {}, puesto: { nave: 'ceiba', traje: 'coral', estela: 'fuego', filtro: 'tinta' },
   afin: { ciencia: 0, vida: 0, gente: 0 }, dec: {}, sup: {}, siempre: { n: 0, sis: [], rep: 0 }, final: '', vistos: {}, todo: EDICION !== 'libre', compra: {},
   cuenta: { vuelos: 0, perfectas: 0, minerales: 0, caidas: 0, distancia: 0, tiempo: 0 }, visto: Date.now(),
-  aj: { idioma: '', musica: .5, efectos: .8, voz: false, vibra: true, tam: 1, contraste: false, quieto: false, zurdo: false, vel: 1, ayuda: 'no', invul: false, disparo: true, avisos: false, fps: false, teclas: { izq: 'ArrowLeft', der: 'ArrowRight', arr: 'ArrowUp', aba: 'ArrowDown', a: 'Space', b: 'KeyX' } }
+  aj: { idioma: '', luz: 'auto', luzT: '', musica: .5, efectos: .8, voz: false, vibra: true, tam: 1, contraste: false, quieto: false, zurdo: false, vel: 1, ayuda: 'no', invul: false, disparo: true, avisos: false, fps: false, teclas: { izq: 'ArrowLeft', der: 'ArrowRight', arr: 'ArrowUp', aba: 'ArrowDown', a: 'Space', b: 'KeyX' } }
 });
 function une(b, g) { if (g && typeof g === 'object' && !Array.isArray(g)) for (const k of Object.keys(g)) { if (k === '__proto__') continue; b[k] = b[k] && typeof b[k] === 'object' && !Array.isArray(b[k]) ? une(b[k], g[k]) : g[k]; } return b; }
 let S = NUEVA();

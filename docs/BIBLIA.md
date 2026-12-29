@@ -64,6 +64,7 @@ Tinta gruesa, medias tintas y tres colores por temporada. Las reglas están en `
 | `00-base.js` | Azar con semilla, guardado, controles, sonido y música compuesta en vivo |
 | `10-tinta.js` | Todo el dibujo: naves, trajes, planetas 3D, escenas y retratos |
 | `30-datos.js` | Mundos, niveles, economía, colección y logros |
+| `12` | Luz: iluminación, atmósfera y revelado final en la tarjeta gráfica, con respaldo plano |
 | `31`, `32`, `36`, `38` y `39` | Historia en español, inglés, portugués, francés e italiano |
 | `37-dilemas.js` | Veinte dilemas más; el francés y el italiano van en `38` y `39` |
 | `33-recuerdos.js`, `34-idiomas.js` | Recuerdos y textos de menú |
