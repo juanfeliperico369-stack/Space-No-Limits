@@ -61,3 +61,6 @@ Pedido del 29‑dic, «sigue» (después de la 1.5.0): Completado (1.6.0), con l
 6. Página publicada, prueba cerrada en Google Play y, después, PC.
 
 Hecho en la 1.3.0: luz y materiales (`docs/ARTE.md`). Hecho en la 1.1.0: historia en portugués y veinte dilemas nuevos. En la 1.2.0: historia en francés e italiano.
+
+## Puente entre las historias (29‑dic)
+Pedido del autor: conectar los universos sin que ninguna historia dependa de otra. Estado: **En proceso**. Las reglas, el mapa y el texto propuesto para este juego están en `PUENTE.md`; falta que el autor lo apruebe para ponerlo.
